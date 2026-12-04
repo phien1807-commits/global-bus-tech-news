@@ -1,18 +1,83 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03 23:59:47 UTC",
+    "last_updated": "2026-12-04 13:24:13 UTC",
     "total_articles": 80,
     "sources_count": 6,
     "stats": {
       "total": 80,
-      "electric": 54,
-      "autonomous": 7,
+      "electric": 55,
+      "autonomous": 5,
       "hydrogen": 7,
-      "its": 6,
+      "its": 7,
       "market": 6
     }
   },
   "articles": [
+    {
+      "title": "Hanoi proposes retaining rapid bus service beyond 2026",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaldOelRfMURycUFwaEV0dF9LVGJYbjRQU0JkUW1ycEFZUVBlVnQ3cWdRSGtPb2l5SmZQRF9FOWNmZndkdXVWdVlSYzhLaU1WWlhNRExIRW9SQmZNV0VQNzNZaHBsWHJVVjA1RzdzSlFtMnJRbkZTQS1YRzhVQkV3azlLaFA0YWtwd0U3cVg3M3g5eTZXSDNkTC1FRzZvSXNTZjFKQk9EWUtXUnhZX0JWQjdHZ09iZHFRX253NA?oc=5",
+      "source": "DTiNews",
+      "pub_date": "2026-12-04 10:46:00 UTC",
+      "pub_timestamp": 1796381160,
+      "description": "Hanoi proposes retaining rapid bus service beyond 2026 DTiNews",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "MAN showcases Lion’s Coach E at AutoCar Expo in Lyon, with first customer vehicles due by end of 2026",
+      "link": "https://www.sustainable-bus.com/alternative-drive-coach/man-lion-s-coach-e-electric-autocar-expo-lyon-2026/",
+      "source": "Sustainable Bus",
+      "pub_date": "2026-12-04 09:29:41 UTC",
+      "pub_timestamp": 1796376581,
+      "description": "MAN Truck & Bus is showcasing its battery-electric Lion’s Coach E for the first time in France at AutoCar Expo in Lyon, with orders already secured from several French customers. The German manufacturer announces that preparations for production at its plant in Ankara, Turkey, ar...",
+      "image": "",
+      "category": "Fleet & ITS Tech",
+      "category_vi": "Quản Lý Đội Xe & ITS",
+      "category_id": "its",
+      "badge_color": "amber"
+    },
+    {
+      "title": "Skoda takes over Bluebus assets and engineering staff to expand electric bus and trolleybus business",
+      "link": "https://www.sustainable-bus.com/news/skoda-bluebus-acquisition/",
+      "source": "Sustainable Bus",
+      "pub_date": "2026-12-04 09:02:59 UTC",
+      "pub_timestamp": 1796374979,
+      "description": "Skoda Group has completed the acquisition of selected assets of French electric bus manufacturer Bluebus, taking on part of its workforce. The Czech group announced the completion of the transaction on 1 December 2026, with the acquisition focusing on Bluebus’s engineering expert...",
+      "image": "",
+      "category": "Fleet & ITS Tech",
+      "category_vi": "Quản Lý Đội Xe & ITS",
+      "category_id": "its",
+      "badge_color": "amber"
+    },
+    {
+      "title": "Picking up and dropping off students by electric bus, double benefit for urban areas",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUliOVJOanVydUF1MnF5RXktTXJ5cHA4VGdjQ2dKdl8wVkJrMkMxbGx1ZUlnUkw1bWJmLUNGdEpNeDFqYUpOTkJhNEtTUFhDY092TFNXMi1kZEI0NzQ2OU1UN19GLV9EZ0VyMDFDUDhzTkl3bVlLemFWUjJRTTJOSVc2WFNuSktEZ2wtb3NLeFhuZF92NjFSZkdNR2h2M2paSEE?oc=5",
+      "source": "Laodong.vn",
+      "pub_date": "2026-12-04 05:00:00 UTC",
+      "pub_timestamp": 1796360400,
+      "description": "Picking up and dropping off students by electric bus, double benefit for urban areas Laodong.vn",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "North Holland Province boosts electric bus fleet",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOFhyempuWjh5eHZ3VVVRZ2NIWWx6Z0xBZDBVbGVyZUpmb3JCbVgteWx0RGJmSHlyd203MUFZbjUwZ1hKd1hGWUlCeWFBOXpFLW05QWZjbWw0ZUl3YWFIRGlBcXV2aVVoMVZsRlJTY1hvUlVFZlIxcEV5S2x1ZjVNOU85T0REVTAtRWhQb1YxaW9ZX0t6b00zZmRHVVpwdUkzV002eUxpOVI?oc=5",
+      "source": "Smart Cities World",
+      "pub_date": "2026-12-04 00:00:00 UTC",
+      "pub_timestamp": 1796342400,
+      "description": "North Holland Province boosts electric bus fleet Smart Cities World",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
     {
       "title": "Biz Briefs: Luminator Extended at WMATA, IndyGo Teams with Masabi for Open Payments, and More",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHhQYXJHSUY3Ui04UVhVZEZ3QzZxQ21yWnlrTkZlMFhvZnd4QUQyRUoweTFqaGJzcGtNUER6ckJ1Um9sZGxLQXlFS0w0eVVKdC1EbE1TcnhwS3dXNEJVTGpTYjhCQWVQTklReXJhTUl6RTNNcEpMMEFkNDRvOHVoc2gxNzJodXJha2FPa3FXenZkbE93NUcyejZKbmZSaW1LZ25ROUhxckhjOFowMDRqYUVDY2NCdUxFQ1JzSy1WQVVXNFIt?oc=5",
@@ -170,6 +235,19 @@
       "badge_color": "emerald"
     },
     {
+      "title": "City targets fully electric bus network by 2027",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fNk1ORkF1SF9sVGdBSFBEQ3lUcE9QX1RHQ3ZaSEtzNlhLY2NSSUZ2QVZkUVVUNnNCeWhaS3loUHpRdmNBSHo3WFJVdnhINnNQNG4wUEVOLUkxUTA?oc=5",
+      "source": "BBC",
+      "pub_date": "2026-12-02 05:57:25 UTC",
+      "pub_timestamp": 1796191045,
+      "description": "City targets fully electric bus network by 2027 BBC",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
       "title": "Solaris delivers 13 hydrogen buses to Béziers in southern France",
       "link": "https://www.sustainable-bus.com/fuel-cell-bus/solaris-urbino-hyrogen-beziers-mediterranee-france-delivery/",
       "source": "Sustainable Bus",
@@ -274,32 +352,6 @@
       "badge_color": "blue"
     },
     {
-      "title": "VAG Nuremberg to reach 75% electric bus share with 21 new MAN articulated buses (powered with locally-produced batteries)",
-      "link": "https://www.sustainable-bus.com/electric-bus/man-vag-nuremberg-delivery-electric-buses/",
-      "source": "Sustainable Bus",
-      "pub_date": "2026-11-27 15:46:04 UTC",
-      "pub_timestamp": 1795794364,
-      "description": "MAN Truck & Bus has handed over 21 Lion’s City 18 E electric buses to VAG Nuremberg, equipped with battery packs manufactured at MAN’s local production site. The vehicles, handed over on 27 November 2026, are the first MAN articulated electric buses featuring eight MAN BatteryPac...",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Iveco Bus reshuffles commercial leadership following Tata takeover: Giorgio Zino to oversee international markets, Petros Spinaris to lead Europe",
-      "link": "https://www.sustainable-bus.com/news/iveco-bus-giorgio-zino-international-markets-petros-spinaris-europe/",
-      "source": "Sustainable Bus",
-      "pub_date": "2026-11-27 14:23:31 UTC",
-      "pub_timestamp": 1795789411,
-      "description": "Iveco Bus announces three management appointments across its commercial and customer service organisation, covering both European and international markets. The appointments, communicated by the manufacturer in a press note dated 27 November 2026, involve Giorgio Zino, Petros Spi...",
-      "image": "",
-      "category": "Fleet & ITS Tech",
-      "category_vi": "Quản Lý Đội Xe & ITS",
-      "category_id": "its",
-      "badge_color": "amber"
-    },
-    {
       "title": "The Hidden Challenge of Electric Bus Design",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oOFZHUVpqRkdJM045RjQ4Tzg5eGRabXJKZ24tby1GYzMyNXNfTllTMzJTWGw4SzR6N2U2NjdrTl9zYXk4NHRIcjNuTTVveUs0S3lDbmxiTDBUVjc3aGQ0a0todkQ0M0pKOVBiRV9GTUpYam8?oc=5",
       "source": "Bus-News",
@@ -326,12 +378,25 @@
       "badge_color": "emerald"
     },
     {
-      "title": "Kim Long Motor delivers 100 electric sleeper buses in Vietnam",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbVhjQ1pBeXZpbkw0S3FZRUVTUHBLZFVkS3VPN1FmMmYxTVJHN01ydjlfRjMyd2FkLUtLc1gxQWRHdS1Ob3FWMU84TFYyZHJhSTdkd2pnU1dUUWhPS3NSaGhVVzgxWHdEY0gxZ25sNVRlc2VyNjAyWUdUUzVnVFFWOXU3emMtUnl6VWZvNUU0TWs4UENaUFlrY0tmMXRJdVA5?oc=5",
-      "source": "electrive.com",
-      "pub_date": "2026-11-26 15:00:00 UTC",
-      "pub_timestamp": 1795705200,
-      "description": "Kim Long Motor delivers 100 electric sleeper buses in Vietnam electrive.com",
+      "title": "Phuong Trang electric buses offer passengers an enjoyable experience.",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmpaMHdTbkZXRTNFRURvdm9jR1JMeW1KT05QZXVrTjIzM1JCX3RFY1NuemxLd1UwT01MVXVwTGxMdVR0a1kzWXJIc25pZWpXWk01dGpVNF90RWgtWGRTeUVLeVVwNTFCR2Jzb2pYQmZTVjBMWEJCbUpHWUhid0ZPdzJpOGYtWmtYTkEyMHZyOA?oc=5",
+      "source": "Vietnam.vn",
+      "pub_date": "2026-11-25 08:00:00 UTC",
+      "pub_timestamp": 1795593600,
+      "description": "Phuong Trang electric buses offer passengers an enjoyable experience. Vietnam.vn",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "VinFast Puts India Electric Bus Plans on Hold, Prioritises Cars and Scooters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQalhFVDFBNDg3SW5zUEFzSk00dVRpNlV4Ul9UZUdtcW1MVjN5YmVoUFU2bERHZ0ZnS2tUVFRpbVFrNENaT1FxdzJwcWoyZTZ3QU9lTUxKdEU3ckl1bTc1OGstMmxsQ3JkT3N4SnFfX3ZPRmNqaDFxVmlncFNTTU90cnZQQ1FSZ0pWNDV1SjhFUUtWc0xIczVXWGx1V185eWhneEtLeUd1VGVZZDVRaVJ1Qlpwd9IBuwFBVV95cUxQdWVoRnRmTnVxZXpYNW1JdjJSdUo1RlBvbUhpcjFuTGxsNTJNM1ctaHlqSlNlUUxiNHVmUEdULVZKYzhUMWNVQWo1UURDUEhYbVEwbkwxeU1JVVBWV2FUY1k1alZsVjVuemQxV0JMN1hBN2wxSGg2cDNScWRQQ0ZPQ2Z5NXVWWjJ3bXBIMmRtR0dVRXp3SEhBaC1OX3ZSZTlqQ29ET2Q4LUJ4a3RSbU0zQXdqaWNyb0E3WVcw?oc=5",
+      "source": "Autocar Professional",
+      "pub_date": "2026-11-22 08:00:00 UTC",
+      "pub_timestamp": 1795334400,
+      "description": "VinFast Puts India Electric Bus Plans on Hold, Prioritises Cars and Scooters Autocar Professional",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
@@ -501,19 +566,6 @@
       "pub_date": "2026-11-09 08:00:00 UTC",
       "pub_timestamp": 1794211200,
       "description": "Bus Axle Market Growth, Demand & Industry Outlook 2026–2034 Fortune Business Insights",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Hanoi to put 31 more electric buses into operation",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc0JqZldteHFIeWdtNE85VGJMUFVpSXc3ZGgwQ2pqaVRhTlNCVksxMEdaeWRERHF6djMtUGs0VF9zbk9IUG4wLWhkNGlhVUNmYzMxMTZmVzg5TENoNGVKNHJ5aDhVUk05VXBub3BNd0FkalhZNlVQX1k3QnV0aHVIb0RqX0l5RTlack1yUTNjVXBHVUZqOWc?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "pub_date": "2026-11-07 08:00:00 UTC",
-      "pub_timestamp": 1794038400,
-      "description": "Hanoi to put 31 more electric buses into operation Vietnam+ (VietnamPlus)",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
@@ -898,6 +950,19 @@
       "badge_color": "emerald"
     },
     {
+      "title": "Ha Noi accelerates electric bus rollout in 2026",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1ZXMnh0UWpuVFVReVZuV3ZiMGxJT1BsQURTY0l5TVR4M0Z5SzBHU0w0aDZVUHl4Y29HU3B6RElSM3c5SC1zdDBhSmRzOG9NZktVbmk1YldfMHlEOF8tZEpqVERjZkZ6amstS0VEd0pwQlNBSl9NUjg2REtQN1pCMTI1YnBoeVVFYk9QTEdn?oc=5",
+      "source": "Nhan Dan Online",
+      "pub_date": "2026-10-11 07:00:00 UTC",
+      "pub_timestamp": 1791702000,
+      "description": "Ha Noi accelerates electric bus rollout in 2026 Nhan Dan Online",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
       "title": "Electric Bus Procurement and the State of India’s Public Transport",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnAzWHNTMklrdjI3dmtxdkJzRzkxdFVGd3c4QVVrc1Z0VlkzeWd6bFczTEdxYTFlLTB4NUFGQXVoRWlyM1laMl9YeWVBTnJlTDdWWHkyS29vVzlLdzBjaWVlRnl3N2RKQUlzZHZxRS1IZ3ZUQkQ3WV9oUnhsclJ3ZjcxTTJHcVF6LTZVVEhOVFJBM1hCSUpyZmdnNXd2V0I1MHpxM1I3YmU?oc=5",
       "source": "orfonline.org",
@@ -987,71 +1052,6 @@
       "category_vi": "Quản Lý Đội Xe & ITS",
       "category_id": "its",
       "badge_color": "amber"
-    },
-    {
-      "title": "Schools could lead India’s private bus transition, World Bank expert says",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1AzSnJCUkk4Mi0zMjRqcFNYbzlkTXFMekVNTHc5YW1vS0ExM3NrRFdXWG80TnBwSWdFYkZGbHh3Ums5M0hYWVVublhJTld4YjVGQnNMVmNMcmZXMFgyY1JwMExGODNMMExsQnNXWlFrVUhHVlJxTUsxRWliSkFObk9JMzZXNWNiT0xPdm9VaVJ4bURsN2MxT3FsbW5KTVQ3aEdlVEtTWldhRV85b1E?oc=5",
-      "source": "electrive.com",
-      "pub_date": "2026-10-08 07:00:00 UTC",
-      "pub_timestamp": 1791442800,
-      "description": "Schools could lead India’s private bus transition, World Bank expert says electrive.com",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Autonomous electric bus service now available in Putrajaya with RM1 fare",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3hOWlUtOFI0ZGlQZ3ZJTlQ4VFYwVXNPT0FCLVd1SFFGRFV4NV9BVVF4TTRFZGhZbXBUMDJjc1BRaGtCUlNFVlNZN2NMeVBfUlpYdXlHQ1hBUnRZUExNRm9xcGxFUURJQkxwRmQ2TG1SWnU1TXAzUUxhcllHR0hVbURoR2ZUY1lsV2daUHMwWU1qdlRyUFo4VWJsdHFkTGc3R0tvb2lkUzZsQUZvR1N0UGZMNUt1aXdSLWRvcThUWG5FMlk?oc=5",
-      "source": "The Star",
-      "pub_date": "2026-10-07 07:00:00 UTC",
-      "pub_timestamp": 1791356400,
-      "description": "Autonomous electric bus service now available in Putrajaya with RM1 fare The Star",
-      "image": "",
-      "category": "Autonomous & AI",
-      "category_vi": "Xe Tự Hành & AI",
-      "category_id": "autonomous",
-      "badge_color": "purple"
-    },
-    {
-      "title": "VinFast to bring electric buses to US in 2028",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWlrUEx1SjBkNDRxbHVGQU13dUhMZjktY2wxR3ZCeDBPV1A0VlNRZ1Y3WDZKSEZBcE5oZFpMSlU1Nm5Ramg2MnZIcXFWZmU4LXdfSHJTeERvWkhvZk5EVzE3YXNBMjc0Q0lEODhrMnRwaFUzNDVQemV0RHpveDVJSDd1Y2tKU1hNR1Jj?oc=5",
-      "source": "electrive.com",
-      "pub_date": "2026-10-07 07:00:00 UTC",
-      "pub_timestamp": 1791356400,
-      "description": "VinFast to bring electric buses to US in 2028 electrive.com",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "What we saw at APTA EXPO 2026: Solaris makes U.S. debut, new COR Transit brand, ZAVIR shuttle concept (and more)",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aV0djb3J0cVd2S3JiX2w4X0o4QlNDM2NSQTdkNXgtRi1NV1FBem91X0xsTHhxZnA2OW9wSnBSbzIzT1N4S09GV0lEa3ZFZkZ6Q3ZLcVVCNkowcl9uTkpoVGR5U1NTVU5HSmQ1eWNweDF5cENVMkZuZQ?oc=5",
-      "source": "Sustainable Bus",
-      "pub_date": "2026-10-07 07:00:00 UTC",
-      "pub_timestamp": 1791356400,
-      "description": "What we saw at APTA EXPO 2026: Solaris makes U.S. debut, new COR Transit brand, ZAVIR shuttle concept (and more) Sustainable Bus",
-      "image": "",
-      "category": "Autonomous & AI",
-      "category_vi": "Xe Tự Hành & AI",
-      "category_id": "autonomous",
-      "badge_color": "purple"
-    },
-    {
-      "title": "VinFast of Southeast Asia's richest man to launch eBus platform in US",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTko1bW1wa1ZqTFh4ejc3MGlvck1Hck1WNWZWTW83aUtjYWFmUjBHZlh1aGRZeDZQRUI0YzhBRzlmT0lDXzBsRWVRT1hxZzRoWUhjbHIzbXowTjlBN3l2dEhqeUp0MG95U1VveTRReUxwbHBkMHZIckZiQnlYQ1BsZ1BuSUNnTHA4UXVvMWRJMWJEdm5QUXVqdnBNM2RyM24xazFERURXXy1NVG5kUmhtNm5YbXlMZ0o2aG1vXzVibmtGZW0t?oc=5",
-      "source": "VnExpress International",
-      "pub_date": "2026-10-07 07:00:00 UTC",
-      "pub_timestamp": 1791356400,
-      "description": "VinFast of Southeast Asia's richest man to launch eBus platform in US VnExpress International",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
     }
   ]
 }
