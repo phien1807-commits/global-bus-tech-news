@@ -1,24 +1,37 @@
 {
   "metadata": {
-    "last_updated": "2026-12-12 13:53:22 UTC",
+    "last_updated": "2026-12-13 11:57:08 UTC",
     "total_articles": 80,
     "sources_count": 6,
     "stats": {
       "total": 80,
       "electric": 36,
-      "autonomous": 10,
-      "hydrogen": 17,
+      "autonomous": 9,
+      "hydrogen": 19,
       "its": 11,
-      "market": 6
+      "market": 5
     }
   },
   "articles": [
     {
+      "title": "Singapore reviews bus operating model as technology transforms services",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdldNbEVwdTJzSFZoZWxsUVZ4MEFadENyZWVyZVBBWjRBZzRBeDBzSm81QlFfZFFKSjJkN3h3dEVPNlF2V1dmTGpJXzBnRXRzMjJlU1RkeE15aFV2MkFGU0pIR2FXRjZ4YzVfMzgzNm1oWFdja2tobHNZSFdJQkdyMXhtYzRoOXhicElkUGhRY3I5MGZ1aWpacmlEakUtT1V5NVh1QUZCQVVTa0x4T1haU1NB?oc=5",
+      "source": "联合早报",
+      "pub_date": "2026-12-13 10:02:39 UTC",
+      "pub_timestamp": 1797156159,
+      "description": "Singapore reviews bus operating model as technology transforms services 联合早报",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
       "title": "Oman to Trial First Hydrogen-Powered Public Bus",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlJpcC1xbWZ0cmlZV2hHUTQzeERUUnh4RGNKNVZkMlE1ZER6ZmFCSDZNVkQ2a0dMaU1PQnk3UFhDUjVtNlN3QVFIZ2x3SHdWY0xBTmZzakZxSHBsdldjTkh5ZUdjZUdETmNLUnlNb01XYlVkSXotM01xOHduY2lpZFpsVkdvOWhRS1hnU2VHcFpwUQ?oc=5",
       "source": "News of Bahrain",
-      "pub_date": "2026-12-12 08:30:21 UTC",
-      "pub_timestamp": 1797064221,
+      "pub_date": "2026-12-12 08:32:04 UTC",
+      "pub_timestamp": 1797064324,
       "description": "Oman to Trial First Hydrogen-Powered Public Bus News of Bahrain",
       "image": "",
       "category": "Hydrogen & Fuel Cell",
@@ -40,32 +53,6 @@
       "badge_color": "amber"
     },
     {
-      "title": "Zum Celebrates Historic Milestone with Ribbon Cutting for Northeast's Largest 100% Electric School Bus Fleet",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMVVCWE5JZGM5WlYteHNwUHB6S3Fzc0h1WGVEZVE5TERjVUJnaDlpZEFiY1lEZ2p0aDRqdmE1aENCMTRiVFNpcnBTa3BHdGJTTWJFRElCa25OTDg5NTFfWl9ockNfanJ4bU82UGZXOWJlRWFqMzZkcm1qeUY1Q1U3OTNBXzhBOERZT1pwRnVoQXpHdU1MWVI4bVpfY0NlTFZ5LS1kaDlTUFl6NEwtWTZMZEF4RXRzaGxobzFQajNjaF9qcHBQMWlpeTJGZ0JtUWxKRUhSQ2RtU2pWVkFZX0R1SQ?oc=5",
-      "source": "School Transportation News",
-      "pub_date": "2026-12-11 22:42:28 UTC",
-      "pub_timestamp": 1797028948,
-      "description": "Zum Celebrates Historic Milestone with Ribbon Cutting for Northeast's Largest 100% Electric School Bus Fleet School Transportation News",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Storer completes $3.7 million school bus charging project in California",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUzZQTFlNQnFXaDVjOHB5OFNiNHU3MF9KOFJIYm1BLVFvdS0tQ0c3OGxWMUpSS3RvTEZnT19SRDFvY0JDaXN3aGVvNllaX09ZSXFuX0dtaE9pMWliV2FLT3k3Q1lMa3p3Y1JZZVRDRTFCZnFhNWVPcXFzVDcxZXVqa0JxTnZNcmtqcDlyQVpwanRhNXdYNnk4b3o3YTZ0NGpvbVNpWjZPekxkMFdK?oc=5",
-      "source": "Bus & Motorcoach News",
-      "pub_date": "2026-12-11 17:00:02 UTC",
-      "pub_timestamp": 1797008402,
-      "description": "Storer completes $3.7 million school bus charging project in California Bus & Motorcoach News",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
       "title": "“Made in Europe” buses: four manufacturers call for full value chain recognition and realistic battery sourcing timelines",
       "link": "https://www.sustainable-bus.com/news/hess-solaris-vdl-kbus-call-made-in-europe-iaa-letter/",
       "source": "Sustainable Bus",
@@ -77,19 +64,6 @@
       "category_vi": "Xe Buýt Điện",
       "category_id": "electric",
       "badge_color": "emerald"
-    },
-    {
-      "title": "Pasadena’s Hydrogen Station Contract Faces December 31 State Grant Deadline",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd05IUTRsVndRTHhTOTFYRHVUVVFtdndiNTNjUnF2dkxwcjhMWVNxbVpkRnFUWEtLSGJ1MWdEb3k5S2JwUk1aTjIyRnNsUkNSaTBya2ZlU18tNTFsLUQ5cGllRnlwX3d1amNLd0htQWpESDhXUE9MbVl4clgxa0hrQWdYMWNHMnJjTmI3a0h0NFE3S00tdlN4T1FaRlgzS0dKbEpNeGlXYmlhNXA2RXVoQjRB?oc=5",
-      "source": "Pasadena Now",
-      "pub_date": "2026-12-11 14:42:41 UTC",
-      "pub_timestamp": 1797000161,
-      "description": "Pasadena’s Hydrogen Station Contract Faces December 31 State Grant Deadline Pasadena Now",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
     },
     {
       "title": "Karsan expands its presence in Italy’s Consip procurement programme, with 538 zero-emission vehicles sold to date",
@@ -196,6 +170,19 @@
       "badge_color": "purple"
     },
     {
+      "title": "VVTA brings hydrogen fuel cell buses into service in the High Desert",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQelk1LUVfQUlWMzNsTGkwRWNHU2RJUmRvUmVnTUJncE8tM25jb1hvd3J2MVNPZnlaTmVjV0xVak5rLUFNMFY4SWtQZ3hoSTY3bTJNc0RPVXJjYWlyeVNfbnNzcXBRNTFHaVdWT2wyamlsTHNpT2QwclN0cFl6SEZPTzBWVHVFVENDZU1ESFhiakJrYTR3MjdPcnNQVXJxa1U3VzVaOUpTcndBemJUY05J?oc=5",
+      "source": "Hydrogen Fuel News",
+      "pub_date": "2026-12-10 08:00:00 UTC",
+      "pub_timestamp": 1796889600,
+      "description": "VVTA brings hydrogen fuel cell buses into service in the High Desert Hydrogen Fuel News",
+      "image": "",
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
+    },
+    {
       "title": "Dong Nai aims for 50% of its buses to use green energy by 2030.",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa21qZXpNMVBGOG9Rd3E2RmNHUDh0dGlGTUNtaC1GWTlYcWpYTnZuRWs0aGExNGtHM1RxVFJEQ1k2VG5WYnhlQm5BSE10M3k0RWxjaldLOEVfdWJicGdLbHNBeW9YLVhwS1NfQzVPMzNJWGw0NlBKWGdvWTdzLUVRdC1jY1VIc2FIVTNZYTdhQURIWnZPYm5GWWI3MA?oc=5",
       "source": "Vietnam.vn",
@@ -261,43 +248,17 @@
       "badge_color": "purple"
     },
     {
-      "title": "Redford Union School District Officially Deploys Five Electric School Buses",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnRGXzE2X3lDVUpCRmFtTVd5dk1EYlpiNTg1NkVDaFRhelVfcjN3X0FMN0pWNW5GOEVZdE04c2Q0UE02d001RVdENkxvWkRUQk1MLW5SNm41MVp1bjJJaHBiXzhQX09UZWxyWDZkZVFVbEtadk5jb2dEdHVBY2dGYnVHUzIyY1VDMXdZZGt6SnZ2bk55bFVza2ZqZTI4T0xhdHRTNzhETW5kVlF6OVp0YmdsaHRiSTQ?oc=5",
-      "source": "School Transportation News",
-      "pub_date": "2026-12-09 19:18:12 UTC",
-      "pub_timestamp": 1796843892,
-      "description": "Redford Union School District Officially Deploys Five Electric School Buses School Transportation News",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Oman to test first hydrogen-powered public bus in year-long pilot",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzBwc20xYlVvdzd6QkV0UklRQlA1TF9ZbUVONnV4RVFiVDhPNnJla2dOSXByYlBUWWdHSFJYeWZmZDd3ZTdJLXA3SGJNWjVzTTRDOXl3RFEyYVhhU0U5RnFKdlQyZUNVNllVT3ljME82V1pXSEJfdU1peHpUei1YTzB6dlJhandSNkozY21hZzFSZDh5VHBnMGV3aDNmZXYzelFyb19paEIzcjBDRmN6MnFwenLSAcoBQVVfeXFMT2w3emNTdWJ5ZXlVLVBqSmJYQ3FyaUhIczhuMkhGYmZOTXZrdzJtWUtoR2ZDU05hZ1RZSTBKcDF2YzZqNFZmenRvNkpQNWRwSE84RW5SNGxOaTV5RGljbTg0MjY2Tk1BTkkyWmtzbDd5U19aaHVzNEdGOEVtR0RNMEM4d0NTcFZHR05pRW5mVWRuYkNuc2tKLVlFWDdOSTJNdHo1THM0SExlSmxCNWVob2s0LS1QTEFJZjlhZ0MzUmptTXBxeGJJNEhlZw?oc=5",
-      "source": "Gulf News",
-      "pub_date": "2026-12-09 17:46:44 UTC",
-      "pub_timestamp": 1796838404,
-      "description": "Oman to test first hydrogen-powered public bus in year-long pilot Gulf News",
+      "title": "Hydrogen’s Death Spiral Is Reaching the Companies That Supply the Parts",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXoxS09obTR2QjR3VjViN3ZtODF3S0ZSTk5mVnlteUw1emlNU3dUN3NzeXlqaDQ3R3JVREppM2x5TmZ0amtxYktOaEJEVXN2TVdVeEFrbE56NWFYQ19CbHoyc1poS19NMjJYNFpTdkRXdENNVlRWTGRJRFp0NlVzYXkzVVh0SXRlVzJGYjRlMW0wVjBYSm1kaXhvSHNiUFp6SUxzeDFHU3Fwa0FxZVczNUlGc1hvMmZMMzFxNlJqekEyTGM?oc=5",
+      "source": "Medium",
+      "pub_date": "2026-12-09 14:07:21 UTC",
+      "pub_timestamp": 1796825241,
+      "description": "Hydrogen’s Death Spiral Is Reaching the Companies That Supply the Parts Medium",
       "image": "",
       "category": "Hydrogen & Fuel Cell",
       "category_vi": "Hydro & Pin Nhiên Liệu",
       "category_id": "hydrogen",
       "badge_color": "sky"
-    },
-    {
-      "title": "Mangaluru-Manipal route set to get its first electric express bus; services likely from Friday, subject t",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQWTRST0JuNFBEcktfY0dzZHBtSTF1UWFkMWpGNmtzWFMwTmQwQkhYT0lRcWdzbFJpU082SnNpbm1GbnJwZk5lYW5FZlNmUjJySzhBM0F5S3pmcUJDdzk5bXFxLTRMdHdXMU9CVWhqVlI3bGJoUU8tdENBWEhjaHhaRWJtMVJWLXRPUUx4eFJoMFRjQVRrTXlLWmJiY3YyWTZERmZnVm9KUklFMjQ4VTJYWXFUbUtBWHZxcWtsaWpfRklPQ2FpWXdwNXBJVTA0Q3NEWkREcS1rbFhPbFVTenNJaHpCWW5WMmRaWVIzUlp2YXBPTWtzc0FDWFYxMXRfbUpjTDNrS0paVnBzbjJpR0l0SDNvXzB0dkxRNkNrTWg1Q0hqRF9rVWhLTTlqcWIzeGNvUnotcXVtOUwyVFRFc0400gHEAkFVX3lxTE50cC1Hck5qb1VveFg2YnZvU25LZFJEVVczWUVlRnh0S2NkdGRSWVVibzNmLVdrUGhMSTlJSmF4cjYxaDI0VzlQTGExV3FfOWRVUmw5RE1SaWowZU05ZUZWR1pkQlhNTVNyMTNHY3hFSVpYNmhjN2JzVlVleloxOHM2Nzl2a3FfVXpUSnBtbndnTlo2UERCckFPV1l1RnpTVGpteHVkMGxKeUtiN0x3ejlSNV91WUc5dkVldk16bE1tcW9RWWR3cVRuaDY5YS1mdDMyNXY1MkdYaE9FUWhpbGVDTmo5TTRaNUlYeXllenQ0RTJhS1ZNUHVHZlpPSEZiblduTUZqRnlzNGdtWW1yUzlMc2w2dGNkdW84ZGt4VGhCRW0wUGU5RE9RcmhDV3o4U3RBSVVIeXU2LTQ1alpSNGF4QTAxZA?oc=5",
-      "source": "The Times of India",
-      "pub_date": "2026-12-09 15:24:00 UTC",
-      "pub_timestamp": 1796829840,
-      "description": "Mangaluru-Manipal route set to get its first electric express bus; services likely from Friday, subject t The Times of India",
-      "image": "",
-      "category": "Fleet & ITS Tech",
-      "category_vi": "Quản Lý Đội Xe & ITS",
-      "category_id": "its",
-      "badge_color": "amber"
     },
     {
       "title": "Free bus fares: Hanoi needs more than just a price boost.",
@@ -306,19 +267,6 @@
       "pub_date": "2026-12-09 12:41:05 UTC",
       "pub_timestamp": 1796820065,
       "description": "Free bus fares: Hanoi needs more than just a price boost. Vietnam.vn",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Karsan Brings the Electric Mobility Experience to Bus Simulator 27",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXFzdnN0VFBnMzR4TDY2b3h3N3hhRHdjTWtSZHdfZTlPaGhxbFdUUTN2ZnZLSmd2NEZoeHNmSVVnYTd1ZU5KMUFLX0RsMWhfc0FXN2xoY2l4RFp5WU5QY2Y4ZHVkLTVwUktLR28xR1lsSUhrcjVGSEtlZzFQUnhoMkQ0ek9jbzE5Y2daR2szZS1pRXExZUJ5dGdCSWRSbDFJX05BTWhSaHpaMkEzcVl4N0s4ZEtjZzNBcEkzMlNlZw?oc=5",
-      "source": "PR Newswire",
-      "pub_date": "2026-12-09 12:01:00 UTC",
-      "pub_timestamp": 1796817660,
-      "description": "Karsan Brings the Electric Mobility Experience to Bus Simulator 27 PR Newswire",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
@@ -402,19 +350,6 @@
       "category_vi": "Hydro & Pin Nhiên Liệu",
       "category_id": "hydrogen",
       "badge_color": "sky"
-    },
-    {
-      "title": "Châteauroux launches operation of autonomous electric shuttles",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZWs3VEpHR0xfVlBCdFNHLTl0NzhHUWNZVGVYS3lCQlpGYlJZelkzWW1iQW5YaUxkMXBucU1YUUdJQ0pMc185My0xSmRvVjhXZ0JydEE0T0F6R1pzdjV0T3VtWVU5d2pmVlluWEZDcjBCNVo5ZDVTMU9rVFBiNHVDTm1YNnlhNHNfRFh4T1BwSjhESlhZMk8wZlNpSFY3NzVXeXc?oc=5",
-      "source": "electrive.com",
-      "pub_date": "2026-12-07 13:31:12 UTC",
-      "pub_timestamp": 1796650272,
-      "description": "Châteauroux launches operation of autonomous electric shuttles electrive.com",
-      "image": "",
-      "category": "Autonomous & AI",
-      "category_vi": "Xe Tự Hành & AI",
-      "category_id": "autonomous",
-      "badge_color": "purple"
     },
     {
       "title": "City targets fully electric bus network by 2027",
@@ -514,58 +449,6 @@
       "pub_date": "2026-11-26 08:00:00 UTC",
       "pub_timestamp": 1795680000,
       "description": "Inside VinFast's Net-Zero Climate Commitment Nasdaq",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Bus Air Suspension System Market Size, Share | Growth [2034]",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNThkWVFjNUlCY2ZMempBWWMxQWJ4NHNvRFF5Nkc0M0Q0cHBDV1ZzWHAycXVxRkpXZ2szS0hkMGpkVVI0dXBmS0lKcDA2UXhXNEVzOUZWXzgtcU1iZmFvMnZCZkpWS0NZYmJoVlE1Q3JSV1Z4blZUd3BPQVFEZ09sMXJxYXNjZw?oc=5",
-      "source": "Fortune Business Insights",
-      "pub_date": "2026-11-23 08:00:00 UTC",
-      "pub_timestamp": 1795420800,
-      "description": "Bus Air Suspension System Market Size, Share | Growth [2034] Fortune Business Insights",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Bus Axle Market Growth, Demand & Industry Outlook 2026–2034",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iT1dxNUVnSUk5NEM1TkZJdG13WUI4SXlJbXZSRTZjNEhQcjlaUXNHWVRZMzhROUZQd1liMm01UkFXYmtLbUI5VmUzUlFQa2RCQk1jRlN2cU5TdFpEaTlSdl9fMUNTOU54T0tBZHhBQQ?oc=5",
-      "source": "Fortune Business Insights",
-      "pub_date": "2026-11-23 08:00:00 UTC",
-      "pub_timestamp": 1795420800,
-      "description": "Bus Axle Market Growth, Demand & Industry Outlook 2026–2034 Fortune Business Insights",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Articulated Bus Market Size, Share | Growth Report [2026-2034]",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiS0wwZmc4cldLVjRpTzg4TFJZYktnQkRNRU1NQ2NLZzhlS3ZzMlk3WGc4NUtvNGExMU1jVUpkdGZOTlpmRHc2RVN3LWlSd2dQSnIxNXRsYlB2dEFtNUZXUXBMLVhoRzRBOVkzaHlIbEd5QjFra1M0Nw?oc=5",
-      "source": "Fortune Business Insights",
-      "pub_date": "2026-11-23 08:00:00 UTC",
-      "pub_timestamp": 1795420800,
-      "description": "Articulated Bus Market Size, Share | Growth Report [2026-2034] Fortune Business Insights",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Intercity and Transit Bus Market Size, Share | Forecast [2034]",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnQxSmpuS0QwaW51VWhNZmxOdFc1MUpQVVFoUGgxSzlySDBuY1ZrLTZCMUNGQnJIdVBzdEVvNlRmVkVrZzZ2Xzkwa1Atald5VFZ0V0JlUkdmUVdVNUlfRHhUZVVfRHZRTnNNRlVQTUN3aTVzekFNa3lpRnFQMXpXblFfM05lUQ?oc=5",
-      "source": "Fortune Business Insights",
-      "pub_date": "2026-11-23 08:00:00 UTC",
-      "pub_timestamp": 1795420800,
-      "description": "Intercity and Transit Bus Market Size, Share | Forecast [2034] Fortune Business Insights",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
@@ -690,19 +573,6 @@
       "badge_color": "purple"
     },
     {
-      "title": "Chiang Mai opens electric tram-style bus service with 15 stops",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuMEVUTzhKaGJNNUVtdTJuc2dHM3Rob0VpUGNoVmZIc1o5eEtDSVoxeHlZVklaNmJGUy1XelYycVBZVFpmR3ZvSmswX3dLSmxCaHlUOW5QbGIzUG1fWVdFUV9R?oc=5",
-      "source": "Nation Thailand",
-      "pub_date": "2026-11-18 08:00:00 UTC",
-      "pub_timestamp": 1794988800,
-      "description": "Chiang Mai opens electric tram-style bus service with 15 stops Nation Thailand",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
       "title": "Sacramento Transit Awarded $57.7M for Hydrogen Buses",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNS1hqVXRRc3dmcjFyZ2hXakpPU2ROcll0Z01JanJCMEtiUlRlQk5ZOTE3dFI0aVZYU0k2dmtEalhqejByNVg3SXVfbEwtS2sxYW5vZWxnR1ZyZVFYWmhER2hQZ0l5TEhxdzJZbTlLOVRUV2M1ZXN6YzVHN2V1c3NuVm9sbmItSF82aFBHLVlFR1VINFpuWW9qSkh3SlFpUnozX3VHSElqbGZvNU1XYkp0ZzRSOFJBSVVVQVlIQ0U3d0dsU2s5enVCaXE3UHpKWFo0M0lxdEpSQnB1VDBJMTFNZnVJREw1MXhxeFN4amZObXJRQzh4N19j?oc=5",
       "source": "Fuel Cells Works",
@@ -740,19 +610,6 @@
       "category_vi": "Xe Buýt Điện",
       "category_id": "electric",
       "badge_color": "emerald"
-    },
-    {
-      "title": "SacRT Awarded Millions in State Funding for Transit Improvements",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQWI4ME5pRC1DdkhjcHVEQVFHRjlmT1FzVTEtZGhlVnNsTHFmb2wyZG1FRDhGWENfZUZ1VHdwYUlrTmNoaTFjUDQ4WExLbFRQTnU3T3lFQkdyMmdOd3FtQlpUNTdsWlRuM1E4eWJMLUFsdTd1ZUZqYmJBc2hkZjJteTdwclJDRW5XWFNMaUx2WHZ1NGVvYkxoSHBIZ21STTlsa1cxbzFOcE5ndXFOX3I5YWtucWc?oc=5",
-      "source": "Carmichael Times",
-      "pub_date": "2026-11-16 08:00:00 UTC",
-      "pub_timestamp": 1794816000,
-      "description": "SacRT Awarded Millions in State Funding for Transit Improvements Carmichael Times",
-      "image": "",
-      "category": "Market & Tenders",
-      "category_vi": "Thị Trường & Dự Án",
-      "category_id": "market",
-      "badge_color": "blue"
     },
     {
       "title": "MoHUA team reviews progress of Jammu electric bus depot",
@@ -1052,6 +909,149 @@
       "category_vi": "Hydro & Pin Nhiên Liệu",
       "category_id": "hydrogen",
       "badge_color": "sky"
+    },
+    {
+      "title": "California Transit Training Consortium selects Xpan to develop statewide FCEB training program",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNYWJnYXZybGp5VjZ3Q0c5bTNnNVRwZThqZ09TdlJib0FpVVVJalUzQlJ3X3drckEyUkZ2SmN2eUtTczRoT3o3THY5Sk9oUFpnSEJtb1l5alpVd09BRkJxSXlzOG5CVzllRmpTemN4NTZLcy15S3ljby1FZTF5OGhPbEUtcFNIbGtoV1RWb1Nhbk1IVDg0bk9MamljaEhXVFlfVmtXeGM5dFhmSUhFN3pETzlIMGVVN1pvNmRUT1dZLTEzcHJtUUxVNnV0ang4TXBuOWN4WDFUMjVnVzJxOFR5X1pab3RsMkRYV0VXa3NPSmZ0Rk5ubTVpVzZydzNGbFpNVlFYX0JaZ2FlSmpDTVNxVDNYVGp2VVgxSVNlWmhYaTh6b1o1cWtHblZ6SQ?oc=5",
+      "source": "Mass Transit",
+      "pub_date": "2026-10-28 07:00:00 UTC",
+      "pub_timestamp": 1793170800,
+      "description": "California Transit Training Consortium selects Xpan to develop statewide FCEB training program Mass Transit",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Battery electric vs hydrogen buses: what matters when choosing?",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdTJoMEZyR2lseU5NY1FTN1lOUmR1Yl91TjNuMGlBd3J6MmhtV1NfR0RRNEctemRSa2hTYndVa2pKMVZkYXJYQUJtV2QzOHhWSzBzNFpGcG5mZnZsWmpxWTUwX2lyVW1BNzRpd3lzRkxuVEhOYTNCWURtVjBGN1hFamIySklrSG5SZHc?oc=5",
+      "source": "Sustainable Bus",
+      "pub_date": "2026-10-28 07:00:00 UTC",
+      "pub_timestamp": 1793170800,
+      "description": "Battery electric vs hydrogen buses: what matters when choosing? Sustainable Bus",
+      "image": "",
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
+    },
+    {
+      "title": "VinFast Electric Buses Set for U.S. Launch in 2028 - The Buzz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEdESjAzUDhCY3JLWVJkMGV4Q0I5eVpjREZWWW84bVB6STh0T010WnhmUTlCcS1BVVlZcFdFbnc4US0zaGVPc1pCWVZUdmEwNWxjbUJZZF9WQy1fdElWZmJyamxZZlBJN25TVmZqcC1jTk0zT3cyc0doLVF1MnljRlJR?oc=5",
+      "source": "Electric Vehicle News",
+      "pub_date": "2026-10-28 07:00:00 UTC",
+      "pub_timestamp": 1793170800,
+      "description": "VinFast Electric Buses Set for U.S. Launch in 2028 The Buzz - Electric Vehicle News",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Alexander Dennis and Volvo Buses explore electric bus for UK rapid transit market",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0d2bDNFYjRYYmN1WXhjdm9qWksxMkJ5S2RTSWVjMVF6VFVhN1l2U0FLY2lsV3BUTUFueTFMZU1NRUlSc2hqeFViZjBiM0pPZXVpM2ZkZ01SMHZxXzM3cU1EVFNkWWlRblI3c1VITUY0VXllQjF4c2JuUUJtV3h1OTd6bTlYRHBpMU9UNTdhS1NrT0ZVMjJJUTNHaU5Xb3I4YWJmQVZSSmlWaWpwTmdQT3dwemE4Z2ZJN3o0YkNpS00?oc=5",
+      "source": "The Manufacturer",
+      "pub_date": "2026-10-26 07:00:00 UTC",
+      "pub_timestamp": 1792998000,
+      "description": "Alexander Dennis and Volvo Buses explore electric bus for UK rapid transit market The Manufacturer",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Ljubljana Deploys 10 Mercedes Hydrogen Fuel-Cell Buses",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd1BTTkNzRTlmYXp6ajVEcWd3MjNMSmZ4N2JJUEI4YktYa0V6Sm81LXpyTjZMS1kzR0pqa0tKSjlxT2xVRVRwc0RvTjhvMHhuOXoyUzlSWkloZVpTRmpkOGhFamFMbkduOWxXaGY1eVNaMFJJUEFUN1dEX1VaRWJIUHByU3k2YVdQdGlENnllMDQ5N1FwLWtBcG56SXhMeFdyVXRvS0YtcnRPSVJ4dlpCQXVTWjE1NERPUHkzOW4wbzlXdUcySHg0YU5JSQ?oc=5",
+      "source": "Fuel Cells Works",
+      "pub_date": "2026-10-26 07:00:00 UTC",
+      "pub_timestamp": 1792998000,
+      "description": "Ljubljana Deploys 10 Mercedes Hydrogen Fuel-Cell Buses Fuel Cells Works",
+      "image": "",
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
+    },
+    {
+      "title": "VinFast Auto (VFS) Wins EU Approval For Its EB 12 Electric Bus",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkV0T1I1MkhWeXJWRDRoaEVkUGJ4NWdiWFMzVUs1YkgtY3diVnJ6Q09QVW5vWmp4cUVtLXZBYkFhRmVqYUpLaE1jMzlKVm9MVmZKTW1jN2JwLVNYMkR6UU1KOEJTNWhfY09WWDFrUEllc29pWDNoQjM3VVRCa28yRnI1dG5vNUFtcWpPbjc0WXppTzA?oc=5",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-10-24 07:00:00 UTC",
+      "pub_timestamp": 1792825200,
+      "description": "VinFast Auto (VFS) Wins EU Approval For Its EB 12 Electric Bus Yahoo Finance",
+      "image": "",
+      "category": "Fleet & ITS Tech",
+      "category_vi": "Quản Lý Đội Xe & ITS",
+      "category_id": "its",
+      "badge_color": "amber"
+    },
+    {
+      "title": "VinFast introduces electric bus lineup to the US",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGNFS0k3c3J0QlBqdUNlUWxfclZOUk9JNDY3V1BXYzdKaG9EQWFERnRHZnB0TDNiWmQwdGFIX0NpbzFOSHRHTm1rRTJMLUxVTXVzUkQxWnM5T1lwOEduSU9vQmR5eG9ROWhkRkV6Mk1CZElOeGJiSll1VXNYLXYtWmNra3RVZWFl?oc=5",
+      "source": "Charged EVs",
+      "pub_date": "2026-10-22 07:00:00 UTC",
+      "pub_timestamp": 1792652400,
+      "description": "VinFast introduces electric bus lineup to the US Charged EVs",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Bus Cap and StarCharge collaborate to expand EV charging infrastructure and integrated mobility ecosystem",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN0hRWUVQT2RESERyTDVNVlY0RjlvX0dfSWFkUFFVZEVzWWlObk5lNlRBWHF5TjhlRmxYSGVmRDZYMnl5NEdsbGdfSHEyM0RuWW1mQUpKMURidEw2dTY4ZFFHT0dZWFdXWkpVblRmTmhONnJ4WGZIR3g3Z21IdnZGVTJleElBX0NlcnRfQ1pxblFfZDEzV2tIbkZFSmtRTjdfMHBpVktEalNFc19iWWJOU1RaU01XNEFPVGxsQmNWQWtaQlpBTXhibzBPSk9qUFphd0Ytb3JMaTc?oc=5",
+      "source": "TNGlobal",
+      "pub_date": "2026-10-22 07:00:00 UTC",
+      "pub_timestamp": 1792652400,
+      "description": "Bus Cap and StarCharge collaborate to expand EV charging infrastructure and integrated mobility ecosystem TNGlobal",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Construction Begins on Vermont Avenue Bus Rapid Transit Project",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnpKZFpHcnRnckxNRVVfZ28zYlhkR2ZwNTB5aDk5djdZaEdtM1hZOEpETkUwVVJWeWhrWkFmem1LMUZCeFk0OUx2Sjd2SXAzWWtZQTJZMXFLSHphMTJsYXh6ekdmYUFUaWp5c2piOHR2UDRucUtmUEYxLWpMQW9ySUM5VU5OaUdOQWIwYTBRREZjMlJuZXoteFpIZmxEUQ?oc=5",
+      "source": "Bus-News",
+      "pub_date": "2026-10-22 07:00:00 UTC",
+      "pub_timestamp": 1792652400,
+      "description": "Construction Begins on Vermont Avenue Bus Rapid Transit Project Bus-News",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Rinko Bus, Toshiba and Drive Electro Launch Fast-Charging Electric Bus Demonstration",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWRzXzZ0NldfRmJmY2FmYlIxNlhucm9TRU90MXd2MmdUSFBsZDRMVzJnc0Vma254aHBlb3dpOHA1OTJMSi05aW5WcGl6bkFQMjV2a2V3ei14eFlTNmJrR3drZFIwZ09wM3haWFJuTkNrb0xEbmJxT0NteV9pdUJ1R2o4bElJVDhTcWpwYkFXczVXbGVyczI1eWphTlRtbjEwZU04X28ybGE?oc=5",
+      "source": "Bus-News",
+      "pub_date": "2026-10-21 07:00:00 UTC",
+      "pub_timestamp": 1792566000,
+      "description": "Rinko Bus, Toshiba and Drive Electro Launch Fast-Charging Electric Bus Demonstration Bus-News",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Texas transit agency electrifies two bus lines with Camber Charging EVSE",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOXVlTmtCdElTeVB4SVJBemg4dHhreUhPUlhyZ3hjLXNQTm8zbDg5VHFqVzhJaWcwc0FuM3lzT0d6RldzY3FUbkw1NjJELUcya2VEMVpLMHp2eFROQl9BSC1FNzBVYmdBSjA4M1lRQW9BOWVVTk1JTW5aMVMyODJzd3ZreG9ENndfc09IS000Z1g0cVV6QVVBYXpkUXV6d0w2S19hdHhUcmE?oc=5",
+      "source": "Charged EVs",
+      "pub_date": "2026-10-21 07:00:00 UTC",
+      "pub_timestamp": 1792566000,
+      "description": "Texas transit agency electrifies two bus lines with Camber Charging EVSE Charged EVs",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
     }
   ]
 }
