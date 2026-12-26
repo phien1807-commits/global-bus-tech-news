@@ -1,18 +1,57 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25 04:52:55 UTC",
+    "last_updated": "2026-12-26 04:50:36 UTC",
     "total_articles": 80,
     "sources_count": 6,
     "stats": {
       "total": 80,
       "electric": 37,
       "autonomous": 6,
-      "hydrogen": 16,
+      "hydrogen": 17,
       "its": 9,
-      "market": 12
+      "market": 11
     }
   },
   "articles": [
+    {
+      "title": "Ho Chi Minh City's bus service saw an increase of over 19 million passengers, and the metro network expanded.",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOODVjY085cDNRQndFXzY0VlI3Ti1MVlE1QlplQ0FhalIyclFTRUZwVFVQZkt0WURvTk9QdUpsbGJQbUFKY01mbF9lNU80OEV3MnQ1dmgtbGhxR2x5SmluYlE4MFl3a2oxVWcyVVcxcVEwaERFQVFJR0xQVmw5NFBuQXpjbUxXcTAxV1d1amZOVktSSk9hbXZUS2pzZnlRXzNhVXAw?oc=5",
+      "source": "Vietnam.vn",
+      "pub_date": "2026-12-26 03:39:06 UTC",
+      "pub_timestamp": 1798256346,
+      "description": "Ho Chi Minh City's bus service saw an increase of over 19 million passengers, and the metro network expanded. Vietnam.vn",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Public transportation is gradually becoming a way of life for people in Ho Chi Minh City.",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjlzREt3emZWbEU4ZFVhYlJtSFlKY2p3cmp0NEVWQUlyeXJ0MW5lTHhHcGctZmVwRkYtUDJCNGNEanVFbFpield4a3ZXUmlMU3VzNXVKeTY4V05hQVIyS2h5c21zQ3dzZ3NqZ2ZheUl1WE0zTTdSSExoZTd5NGhkckhYZkxONFQwOGdhd2Q4Yw?oc=5",
+      "source": "Vietnam.vn",
+      "pub_date": "2026-12-25 23:12:49 UTC",
+      "pub_timestamp": 1798240369,
+      "description": "Public transportation is gradually becoming a way of life for people in Ho Chi Minh City. Vietnam.vn",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Test",
+      "link": "https://www.sustainable-bus.com/news/test-4/",
+      "source": "Sustainable Bus",
+      "pub_date": "2026-12-25 14:28:37 UTC",
+      "pub_timestamp": 1798208917,
+      "description": "The post Test appeared first on Sustainable Bus .",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
     {
       "title": "Mid-Capacity Transit Reshapes Mexico's Urban Mobility",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTdSUjNkSGRENEhsYnR4VEUzcm9NS3p4RGtRZ1l4YV9RSDFNeEpHcktIWHpkVHdmNVhQRlJZek1iempHNVBCS1ZhQ3RRYXh2TlQ4NHNIOXEwQmVvTlB0dFgzX3ZMZUJZSjhrZm9HR1R2RDZpSnNOeUdNOXBLT1B4YVphaV81TmtlSWhfdkhHRWZaVzBCWW5VeHptVTRXWUsyNUE?oc=5",
@@ -92,17 +131,17 @@
       "badge_color": "emerald"
     },
     {
-      "title": "Auckland depot upgraded with automatic overhead charging system",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmVLQWJreFVmR3pydU1CMEt5VFU3U0JsTUpwOVFnZHAwLWNvcG5uamw5cXl6RjVIa290aUdpdDBQa3kwVVFSVEQ5RF9lTlN6UHAwRjJVMHFlSUF6bE5YM2Z4dkl4b1BJT2tKeHFDT3FRQ3pVbkQtZmh0V0lXUERma2p0VEVVUDhXYzc1YUdXYlNTSkhTSG93Rng1ZHpKRUFJTzJv?oc=5",
-      "source": "electrive.com",
-      "pub_date": "2026-12-23 11:05:15 UTC",
-      "pub_timestamp": 1798023915,
-      "description": "Auckland depot upgraded with automatic overhead charging system electrive.com",
+      "title": "Kinetic Installs Fast Automated Electric Bus Charging System",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOelBvZThJUDZ6c0J0TVdTZjNzTEN2LUVyUDBub2dBSEI1ZTlMM2pzTXNKRVJhZ3c0dk9KdmVGNXBWQzJ2ZUFtRGZmQ0l6TVhjajFqR01XNDdGeXdhbzMwa3JDUkJweWxMdGQ2NVBySE4tVmxTaWM5dC1oYTRKd2I1S204dmRIWVZrbXlxSl95a2wyTjJadm5NcHI0S1prdFFUWEJNWGt5eDluTVY1bmdUUVM1c2dCZlpvTmp6UQ?oc=5",
+      "source": "Fuel Cells Works",
+      "pub_date": "2026-12-23 12:32:00 UTC",
+      "pub_timestamp": 1798029120,
+      "description": "Kinetic Installs Fast Automated Electric Bus Charging System Fuel Cells Works",
       "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
     },
     {
       "title": "Spain, Renfe’s plans for a joint bus venture hit by renewed suspension of €660 million tender",
@@ -157,6 +196,19 @@
       "badge_color": "sky"
     },
     {
+      "title": "Hyundai Elec City Hydrogen Bus Range 1130km Regional Transport",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWZNNmNYUXVrTFE1ZjMyTmF2djI0alZLcXdfZW4zVG5YbTlTREVWcW1FNlFIeFJlNWNwb0t1T1Zfd0FEN0lFdl9XZTVvVkNWVmZkUllKZUZmdUNWbE9qQXp6X0ZXazVUMVkxZnVqTFdXQXhjQ05TQjUzZkwxNGJqMF9aRmZQUk14MDhDR2hvUEJqWk9sX2hsc0dkVmFFVDc3dWJtRnEzMnMyVVJUTENkMnhabHMzTUtNT1pUYlNaLVRXR01OOVNaWlRB?oc=5",
+      "source": "Fuel Cells Works",
+      "pub_date": "2026-12-22 15:52:00 UTC",
+      "pub_timestamp": 1797954720,
+      "description": "Hyundai Elec City Hydrogen Bus Range 1130km Regional Transport Fuel Cells Works",
+      "image": "",
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
+    },
+    {
       "title": "Hanoi’s Transerco deploys 57 more electric buses, bringing 2026 deployments to 441 units",
       "link": "https://www.sustainable-bus.com/electric-bus/hanoi-transerco-57-further-vinfast-electric-buses/",
       "source": "Sustainable Bus",
@@ -181,6 +233,19 @@
       "category_vi": "Thị Trường & Dự Án",
       "category_id": "market",
       "badge_color": "blue"
+    },
+    {
+      "title": "Implement the connection and integration of bus ticket booking services on the VNeID application.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcnk4ZFNvWUV5cDg3TUtfUFNwRG9nTm1Tem5KTk1kY3RvX3E2ZDRWVmVoQUhlVnNJbElhektHNHVqODhIM09tT2VPN0FEbDRPMmQ1d0hUbVUteE4yc2F3NngtQS00ZGJ0ZWRoalZ1cXVYb2FMclJsTE1fZVI3Yk5TVHZjTzQxMmJfQ3dScWJONlpXQVdqejItYy1GbTNLQQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_date": "2026-12-22 10:35:00 UTC",
+      "pub_timestamp": 1797935700,
+      "description": "Implement the connection and integration of bus ticket booking services on the VNeID application. Vietnam.vn",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
     },
     {
       "title": "FC Bayern Munich to use MAN Lion’s Coach E electric coach for selected journeys ahead of series production",
@@ -233,19 +298,6 @@
       "category_vi": "Quản Lý Đội Xe & ITS",
       "category_id": "its",
       "badge_color": "amber"
-    },
-    {
-      "title": "School Districts, Bus Contractors Adapt to Fluctuation in Diesel Prices",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTY1QjdDalJaOWMxQ25aQXh6NTVwZFpaUE5LMFAxaEQyWEM2cmZ1SlFZNkx5ZTFObVAzWnVIU3FFa0lGSWQ4LTRsNmd3cmpJaUd0N2VMcFRCRG5RcEk4dFlTVmxkNkd3UXVjNnJjckktVmNMRTJ4TklvWkRPbmUyOXowTmdBWWlZWGN4TmV6dnYtUEtrV1lDUmlzS0VlUWpoZ0gwRDZYWmMycFpMWHc?oc=5",
-      "source": "School Transportation News",
-      "pub_date": "2026-12-22 00:04:20 UTC",
-      "pub_timestamp": 1797897860,
-      "description": "School Districts, Bus Contractors Adapt to Fluctuation in Diesel Prices School Transportation News",
-      "image": "",
-      "category": "Market & Tenders",
-      "category_vi": "Thị Trường & Dự Án",
-      "category_id": "market",
-      "badge_color": "blue"
     },
     {
       "title": "Hyundai launches hydrogen fuel cell bus with a 702-mile range and a smaller battery",
@@ -326,25 +378,12 @@
       "badge_color": "sky"
     },
     {
-      "title": "Vietnam's Kim Long taps BYD technology in new battery plant",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXNqZlNZUmhSb1FkcGlLTGg3Z0hsUXRUVmpYRnRLUncyekFXcnZ6X2FXNVFsaExJQUdSbE14dmJGbXh2N182bDRJSlVYbGFPd2c5WWpaR3I4QU9OZXlyczEzQTNIVXJZT1lzUE1rTldzQ2hKcG9wOFdTZ0c1Z01QUk54YXNkOTNubTVhMDkzTEhSWmxJcGwwVDU1cFR0N1Nncm9GNnIzMko3V29HbTYtTmdKV0VJTkpUX1hCaVlsWQ?oc=5",
-      "source": "Nikkei Asia",
-      "pub_date": "2026-12-21 05:27:00 UTC",
-      "pub_timestamp": 1797830820,
-      "description": "Vietnam's Kim Long taps BYD technology in new battery plant Nikkei Asia",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Hyundai Motor Launches South Korea's First Wheelchair-Accessible Hydrogen Regional Bus, 1,130 km on a Single Fill",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XWUcxQk9zZHNJZXB3VmE4S1B6N3dNN2g4aVJrbzBfSEVla1BlNTJfRVVBMjVhZjdJTkpiSmc1eGxyLXpLcDlzc21pOHlfdVZKNFZBeGxObXJJV1JnNlVYeFJrM0hUeUQ3WXZYVDJZaG1FTU51NFE?oc=5",
-      "source": "BigGo Finance",
-      "pub_date": "2026-12-21 00:55:00 UTC",
-      "pub_timestamp": 1797814500,
-      "description": "Hyundai Motor Launches South Korea's First Wheelchair-Accessible Hydrogen Regional Bus, 1,130 km on a Single Fill BigGo Finance",
+      "title": "Hyundai Launches Korea's First Low-Floor Hydrogen Intercity Bus",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUdlZzNqNTNnRW02NVRzYmhTTG9pZUJmU1ZyV2lDQVFOM24tMzdDNTRqMWl4Q1NuVHVabWo2Tl9kb2NVQTRZVTZsd2dJdkt3VmtXT2pGYTZvQS1LUUo3YXYwa2pUWkZPRVhJNEtrQ1RYSlI4ZFk0RTdMeW9la2FNdTFjd2VySTlpU21JRTM1dC1HdThNcTNCZ1NKUXEyZkwxTVRB?oc=5",
+      "source": "Seoul Economic Daily",
+      "pub_date": "2026-12-21 00:59:11 UTC",
+      "pub_timestamp": 1797814751,
+      "description": "Hyundai Launches Korea's First Low-Floor Hydrogen Intercity Bus Seoul Economic Daily",
       "image": "",
       "category": "Hydrogen & Fuel Cell",
       "category_vi": "Hydro & Pin Nhiên Liệu",
@@ -352,12 +391,38 @@
       "badge_color": "sky"
     },
     {
-      "title": "Hyundai Motor launches Korea's first low-floor hydrogen intercity bus with 1,130-km driving range",
+      "title": "Hyundai Motor Launches Wheelchair-Accessible Hydrogen Fuel Cell Intercity Bus in South Korea, 1,130 km on a Single Fill",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XWUcxQk9zZHNJZXB3VmE4S1B6N3dNN2g4aVJrbzBfSEVla1BlNTJfRVVBMjVhZjdJTkpiSmc1eGxyLXpLcDlzc21pOHlfdVZKNFZBeGxObXJJV1JnNlVYeFJrM0hUeUQ3WXZYVDJZaG1FTU51NFE?oc=5",
+      "source": "BigGo Finance",
+      "pub_date": "2026-12-21 00:55:00 UTC",
+      "pub_timestamp": 1797814500,
+      "description": "Hyundai Motor Launches Wheelchair-Accessible Hydrogen Fuel Cell Intercity Bus in South Korea, 1,130 km on a Single Fill BigGo Finance",
+      "image": "",
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
+    },
+    {
+      "title": "Hyundai Motor launches Korea’s first low-floor hydrogen regional bus",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY1o5TGZ0aWxhR24xMEZRNTF2Nkw3ak00V3BFSUJSY290aXRLb1FQUnlVRnk5TzRGbG9KQ3hicVJPRm95MjBTYkhpNlBaXzlFamR6WnZZMmJrWncybTF4dHhpMnpkZHZCN2h3Qkc5VE5XbXgxeFJzUzJsV29rM2x5YXlB0gGWAUFVX3lxTFA2dlhZeGIzNnNkT1JSU1p3TC1JQmx5cnRLWEtvSkNrRHhlVi1DOXVaNXduajRrT1g5UlZRSWg5WGVidk5GS2NBcVJWYmVKVy1HY1QtMDhZTXA0WUNtbnItaTBkTDVNTTJmMExfV2VGeGNZeFRsbXlEYlQxaTNjai1oTEtBY3NxZWs1MHpKamRxbTRMcGVvZw?oc=5",
+      "source": "Chosunbiz",
+      "pub_date": "2026-12-20 23:56:00 UTC",
+      "pub_timestamp": 1797810960,
+      "description": "Hyundai Motor launches Korea’s first low-floor hydrogen regional bus Chosunbiz",
+      "image": "",
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
+    },
+    {
+      "title": "Hyundai Motor launches Korea's first low-floor hydrogen-powered intercity bus with 1,130-km range",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rU1ZFYUxJMzlNYzNocWIzTF8zTVE1Z0YzaXlRb2Zub1FLQm5SbGpiNkxQRDdVVFJuRE1aN3RGdEZhY0RrWHh6al9RN2JBa29JckViLWd4UVVyVXhqcTJfTU15MzVhNHBtTFdzZXBMU3o?oc=5",
       "source": "머니투데이",
       "pub_date": "2026-12-20 23:40:02 UTC",
       "pub_timestamp": 1797810002,
-      "description": "Hyundai Motor launches Korea's first low-floor hydrogen intercity bus with 1,130-km driving range 머니투데이",
+      "description": "Hyundai Motor launches Korea's first low-floor hydrogen-powered intercity bus with 1,130-km range 머니투데이",
       "image": "",
       "category": "Hydrogen & Fuel Cell",
       "category_vi": "Hydro & Pin Nhiên Liệu",
@@ -391,19 +456,6 @@
       "badge_color": "amber"
     },
     {
-      "title": "Kim Long opens BYD Blade battery plant in Vietnam",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPak9SaE9waWZQRWd3SkxYYU11eURPbDBDcmp3QmRoemdpdjc5Ukh3cWNlZXNhcTZ6MmRxR21JLVVRUG1lNkNmd2hzT0hrN2RqSWNUS2hCOFJSLVhhOVpCQ013d2lfcDk0eklwbGFnN3Ita2VFNktMaWVmeU14empUdmpQWXY?oc=5",
-      "source": "Paul Tan's Automotive News",
-      "pub_date": "2026-12-19 10:12:14 UTC",
-      "pub_timestamp": 1797675134,
-      "description": "Kim Long opens BYD Blade battery plant in Vietnam Paul Tan's Automotive News",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
       "title": "Transerco has put 57 electric buses into operation on 6 routes in Hanoi.",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUVDSlA2azRFWVUxRnYtZU43ZHloVHc2OGlOUzk0WV9vZjUxX3pEV2wyOW1lTDN2R3NZMFBaUmtaZWtqdHJzeGlOQ2dIZEIweW40UXowenpURnBhVnlvX25SaWpYaGZScHJOcGxhQVR2T3VOWEtEUXJQVDRwNGNRMzlqbFVDcmtNRWZMY2hoSFpyZzRXeUE?oc=5",
       "source": "Vietnam.vn",
@@ -417,19 +469,6 @@
       "badge_color": "emerald"
     },
     {
-      "title": "Belfort Accuses EDF Subsidiary of Hydrogen Contract Breach",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QmxzU2RMbDZvcFIta2ZKQUlpOU14enFTNTdRSWVkQ0lhVUpLUUFHb1F4RGxpbmVIOWlQMWp4ZmZLekducFUzNnlTelE4S0tTbk5faUt2S3RaTkxGcXJSRDZRRlFaZw?oc=5",
-      "source": "Fuel Cells Works",
-      "pub_date": "2026-12-18 13:43:00 UTC",
-      "pub_timestamp": 1797601380,
-      "description": "Belfort Accuses EDF Subsidiary of Hydrogen Contract Breach Fuel Cells Works",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
-    },
-    {
       "title": "MAN to invest €1 billion in Germany, securing jobs and production sites until at least 2035",
       "link": "https://www.sustainable-bus.com/news/man-truck-bus-invest-1-billion-germany-secure-jobs-2035/",
       "source": "Sustainable Bus",
@@ -441,19 +480,6 @@
       "category_vi": "Quản Lý Đội Xe & ITS",
       "category_id": "its",
       "badge_color": "amber"
-    },
-    {
-      "title": "Opinion | Made in Europe is about what European public money pays for. By Forsee Power’s CEO Christophe Gurtner",
-      "link": "https://www.sustainable-bus.com/components/battery-assembly-made-in-europe-forsee-power-christophe-gurtner-opinion/",
-      "source": "Sustainable Bus",
-      "pub_date": "2026-12-18 09:06:24 UTC",
-      "pub_timestamp": 1797584784,
-      "description": "Following the contribution by Claudius Jehle, founder and CEO of volytica diagnostics, we publish a response by Christophe Gurtner, founder, chairman and CEO of Forsee Power, who previously discussed European battery manufacturing in an interview with Sustainable Bus and is among...",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
     },
     {
       "title": "Da Nang promotes green transportation and develops charging infrastructure for electric buses.",
@@ -493,19 +519,6 @@
       "category_vi": "Xe Buýt Điện",
       "category_id": "electric",
       "badge_color": "emerald"
-    },
-    {
-      "title": "Pasadena Approves New Hydrogen Bus Refueling Station",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeWxBSGdYRUxQa3hlbjlPbnVaVURjT0dLZUgzbHNxNklFMi14UWh0b1d5cEhOcFZBM2ZJamZINnRwajhKXzAydjl6RXZJQ0RCY1k4QmhreDZ5eXJrZlc2ZFlWcXdZOTBsOWxTOVVoaGxvTmwwYnRMWVpzY2tjMWRYbm51UUFPTUI5NjFGRjVieUJkaWwtNU4yMXJpNG54VFU4TUlZdzluV1JTaWVXekFCMVZLQmtjZTFRTzhuNWRIMEUxQjRTUURLU0t1QVpvQWJtN0F1MDF5aw?oc=5",
-      "source": "Fuel Cells Works",
-      "pub_date": "2026-12-16 08:00:00 UTC",
-      "pub_timestamp": 1797408000,
-      "description": "Pasadena Approves New Hydrogen Bus Refueling Station Fuel Cells Works",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
     },
     {
       "title": "Oman to test a green hydrogen-powered public bus",
@@ -631,19 +644,6 @@
       "pub_date": "2026-12-10 08:00:00 UTC",
       "pub_timestamp": 1796889600,
       "description": "Oman Shell and Hyundai Launch Hydrogen Fuel Cell Bus Trial Fuel Cells Works",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
-    },
-    {
-      "title": "South Korea Launches First Hydrogen Fuel-Cell School Bus",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbTNCckdRNXFLT0tWaFR5WTNURjkxSjdPYTk3RVdmaUtWZjdwZGFDR2J1elNIUEgwb1gwX1ZlQWtISzdPR2t6dGtTZFY5anhhOG1yUllqXzR1UGdqNGtPdEJmMUtRblpidzBHVGkzRm9jVFFNeWtPcGF2Z0FBN1R1Z0cyUS01T1BfQVgwVmtlMG1DTHNsQnozVEVVOWloVHFsWnBPdGlhRUVGY0Q3UFBBa2k0Vk1CbDk1V3NDNkw1dUhGbHVkcURHdzZDVG1BdlBzR1ptVkl3?oc=5",
-      "source": "Fuel Cells Works",
-      "pub_date": "2026-12-10 08:00:00 UTC",
-      "pub_timestamp": 1796889600,
-      "description": "South Korea Launches First Hydrogen Fuel-Cell School Bus Fuel Cells Works",
       "image": "",
       "category": "Hydrogen & Fuel Cell",
       "category_vi": "Hydro & Pin Nhiên Liệu",
