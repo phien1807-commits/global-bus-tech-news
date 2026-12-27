@@ -1,18 +1,44 @@
 {
   "metadata": {
-    "last_updated": "2026-12-26 04:50:36 UTC",
+    "last_updated": "2026-12-27 04:38:15 UTC",
     "total_articles": 80,
     "sources_count": 6,
     "stats": {
       "total": 80,
-      "electric": 37,
+      "electric": 38,
       "autonomous": 6,
-      "hydrogen": 17,
+      "hydrogen": 16,
       "its": 9,
       "market": 11
     }
   },
   "articles": [
+    {
+      "title": "NCRTC Signs Contract with Amnex Infotechnologies for Intelligent Management of Electric Buses Under PM-eBus Sewa",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYU90V25hX016bG1lNDJfdG9IS1VRRnNDWUVaaTZpYlRRelhFX2VOTEJjNjF2WFk2OEdkUUxzRWdXbTZHOFQzWkU5b0lKREIwZm9zTXY5cUI5T3pYd0tDbHZpekpiWFZiYldELVJmZ3NSajdYZWFma0pZeEtBdEdqamxfTTYxblhOdm82R3hSUGFjVHVU?oc=5",
+      "source": "Indian Masterminds",
+      "pub_date": "2026-12-26 12:19:09 UTC",
+      "pub_timestamp": 1798287549,
+      "description": "NCRTC Signs Contract with Amnex Infotechnologies for Intelligent Management of Electric Buses Under PM-eBus Sewa Indian Masterminds",
+      "image": "",
+      "category": "Market & Tenders",
+      "category_vi": "Thị Trường & Dự Án",
+      "category_id": "market",
+      "badge_color": "blue"
+    },
+    {
+      "title": "Hanoi to offer 23 days of free bus, metro rides in 2027",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTl3bUcwTER2bGRmUXItTnhyLVFiVnhqVVM4MTJYSVBQcDI2QldtNU9rcUpwdnlJdDFNM0pnN2t2LWE2cklhS0NINzFUeGIzTTh3MFdPZ0duYmJmangtRUJFWU5RSG13UFUtbjNTc1JnMHhyOGw5MmJiXzVVMml2bTZBaUd4VzE0UUNzQWh5Z1l6NU1oaEFjek5jNA?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
+      "pub_date": "2026-12-26 09:41:02 UTC",
+      "pub_timestamp": 1798278062,
+      "description": "Hanoi to offer 23 days of free bus, metro rides in 2027 Vietnam+ (VietnamPlus)",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
     {
       "title": "Ho Chi Minh City's bus service saw an increase of over 19 million passengers, and the metro network expanded.",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOODVjY085cDNRQndFXzY0VlI3Ti1MVlE1QlplQ0FhalIyclFTRUZwVFVQZkt0WURvTk9QdUpsbGJQbUFKY01mbF9lNU80OEV3MnQ1dmgtbGhxR2x5SmluYlE4MFl3a2oxVWcyVVcxcVEwaERFQVFJR0xQVmw5NFBuQXpjbUxXcTAxV1d1amZOVktSSk9hbXZUS2pzZnlRXzNhVXAw?oc=5",
@@ -66,12 +92,12 @@
       "badge_color": "emerald"
     },
     {
-      "title": "Belize Advances Electric Bus Negotiations with Taiwan",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Za2xEaWhYNzF6YlRiOHBzdGg5eU9sWklqbEYxVkpxajhjTjZpaUVudlhvMnVzU1picEhjQzJNbGd5d3FfZUJCOS1jWFcxTjl3QjJkTE5aOElMdkhPZDdDQTBFTzFTNl9yNzh5MmhtdTRsQ0wzVzJJaTFOejhIZw?oc=5",
-      "source": "Love FM Belize",
-      "pub_date": "2026-12-24 03:27:25 UTC",
-      "pub_timestamp": 1798082845,
-      "description": "Belize Advances Electric Bus Negotiations with Taiwan Love FM Belize",
+      "title": "JPJ Approves Malaysia’s First Three Diesel-To-Electric Bus Conversions",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUhxNG9tS0Fsb0VvcVVEUlFZeU1Yd2dYTDNHWGpBMnJpMVpqWlhGVGE0bG5tRkJDQ0RWeUxOZG9YY1NySnBzX1pMSG93dTJlbi1YVVBKZEd2dXpoZG5sVFlRUmRNQVJocW1tbV9CM0U0SXRqMVRuelAyOGROQ1pXS3VKbUdkOExucTI4T04xVUQwS3NUbXpLN1AyZkdRR0xDWGhJNFRTSThWZVg4VkZLdC1EQms?oc=5",
+      "source": "BusinessToday Malaysia",
+      "pub_date": "2026-12-24 07:13:42 UTC",
+      "pub_timestamp": 1798096422,
+      "description": "JPJ Approves Malaysia’s First Three Diesel-To-Electric Bus Conversions BusinessToday Malaysia",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
@@ -79,25 +105,12 @@
       "badge_color": "emerald"
     },
     {
-      "title": "Daimler Buses Completes Delivery of 51 Electric Buses to SWU",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOTN6R1ZIUG9FaXI4MVFEbVdOSHRVY216dlA4U0ZYQ2NBX1A0Vmg4TEp3MW41cmNUV1JpUV9MbnV4ZkFFRldld2gzN0ZNcnRyVHpaNkp3WmpxdUFjR2EzZmFvQnZicmRwZFlLRW5Xdm9yU1BaY3VuWnVaVE1fM0ZNbXVRckNwTTlTX0h2U0J1UWhXQi1MUUJ4MXdB?oc=5",
-      "source": "Machine Maker",
-      "pub_date": "2026-12-24 00:34:30 UTC",
-      "pub_timestamp": 1798072470,
-      "description": "Daimler Buses Completes Delivery of 51 Electric Buses to SWU Machine Maker",
-      "image": "",
-      "category": "Market & Tenders",
-      "category_vi": "Thị Trường & Dự Án",
-      "category_id": "market",
-      "badge_color": "blue"
-    },
-    {
-      "title": "Broome County lands $5.9M in state transit grants for bus and facility upgrades",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVWZpUDJYbkhNMGJpMmdLWHF4NlJtejNpaFAyT2xac0x5SGFWakFxdnN1aE1HSzV3OHZSOVN3ODNGS1F0cmYtNGs1SV9FU2MwZlQ0Tm9LVkVzeWQxRXUtSExfOF9QaWZZVnpRNS1NeU13b3paVjVQS09nZk53UTBfMEE4Y19HYU5EeU1OUFpjNWRHUy1UNVlVVDc2TGVDdjAz0gG0AUFVX3lxTE9qNWstYjktSW1XM2hOTjRHd2lZcGk1bXB4dGk2S0dBYnpYdmJZTnJfbU10WWVLanVfc2xMcE5tMTlRNENIZVlLREd0LXRxc2pxbXBING1hSWRHN09qaEs3OE93UGhTdGh0QXBxaTNfeUZNbUxHMmVIbjhaUjYwTUVwM2I4WldrMWJjd21hblJnWENSZFAwa3pDNHdCSEVaeFNjdTNuM3JJaEJHUFAwb3U5RG9WRw?oc=5",
-      "source": "WBNG",
-      "pub_date": "2026-12-23 22:05:00 UTC",
-      "pub_timestamp": 1798063500,
-      "description": "Broome County lands $5.9M in state transit grants for bus and facility upgrades WBNG",
+      "title": "Belize Advances Electric Bus Negotiations with Taiwan",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Za2xEaWhYNzF6YlRiOHBzdGg5eU9sWklqbEYxVkpxajhjTjZpaUVudlhvMnVzU1picEhjQzJNbGd5d3FfZUJCOS1jWFcxTjl3QjJkTE5aOElMdkhPZDdDQTBFTzFTNl9yNzh5MmhtdTRsQ0wzVzJJaTFOejhIZw?oc=5",
+      "source": "Love FM Belize",
+      "pub_date": "2026-12-24 03:27:25 UTC",
+      "pub_timestamp": 1798082845,
+      "description": "Belize Advances Electric Bus Negotiations with Taiwan Love FM Belize",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
@@ -131,17 +144,17 @@
       "badge_color": "emerald"
     },
     {
-      "title": "Kinetic Installs Fast Automated Electric Bus Charging System",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOelBvZThJUDZ6c0J0TVdTZjNzTEN2LUVyUDBub2dBSEI1ZTlMM2pzTXNKRVJhZ3c0dk9KdmVGNXBWQzJ2ZUFtRGZmQ0l6TVhjajFqR01XNDdGeXdhbzMwa3JDUkJweWxMdGQ2NVBySE4tVmxTaWM5dC1oYTRKd2I1S204dmRIWVZrbXlxSl95a2wyTjJadm5NcHI0S1prdFFUWEJNWGt5eDluTVY1bmdUUVM1c2dCZlpvTmp6UQ?oc=5",
-      "source": "Fuel Cells Works",
-      "pub_date": "2026-12-23 12:32:00 UTC",
-      "pub_timestamp": 1798029120,
-      "description": "Kinetic Installs Fast Automated Electric Bus Charging System Fuel Cells Works",
+      "title": "Auckland depot upgraded with automatic overhead charging system",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmVLQWJreFVmR3pydU1CMEt5VFU3U0JsTUpwOVFnZHAwLWNvcG5uamw5cXl6RjVIa290aUdpdDBQa3kwVVFSVEQ5RF9lTlN6UHAwRjJVMHFlSUF6bE5YM2Z4dkl4b1BJT2tKeHFDT3FRQ3pVbkQtZmh0V0lXUERma2p0VEVVUDhXYzc1YUdXYlNTSkhTSG93Rng1ZHpKRUFJTzJv?oc=5",
+      "source": "electrive.com",
+      "pub_date": "2026-12-23 11:05:15 UTC",
+      "pub_timestamp": 1798023915,
+      "description": "Auckland depot upgraded with automatic overhead charging system electrive.com",
       "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
     },
     {
       "title": "Spain, Renfe’s plans for a joint bus venture hit by renewed suspension of €660 million tender",
@@ -155,32 +168,6 @@
       "category_vi": "Thị Trường & Dự Án",
       "category_id": "market",
       "badge_color": "blue"
-    },
-    {
-      "title": "Hanoi expands low-emission zones; what do residents need to do to adapt?",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSldEM0lBQ1M1OXRUSEJsMVRTczZuNVVENlF6c0h5dFF2NXFUaF9WeXJLRFJucjNiYmd6UHRLaW5WTnp2RVZvczgtQmFpSUswVjZFaHBuVUVsUmpjM0I0Mkh1RjFrS3l1eWtJdHVqT2RQZTh2bFhfbkJ2cUdDOGVKd2t5UDZRcDlneTgwT0NMM0p4bU9U?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-23 10:02:17 UTC",
-      "pub_timestamp": 1798020137,
-      "description": "Hanoi expands low-emission zones; what do residents need to do to adapt? Vietnam.vn",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Electric bus penetration touches 10% as govt schemes drive fleet electrification: Hanif Qureshi",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaVFvbTlfbmttV2NxMXNaQ3dkMy1UTTBqX09RaFVJMGtJeUtvWUJKWEczUGNCb1ZoZGhsTGxPWktzb0JZZm9NV2RobjVUTkpyeTFiQkJqRnljNnBWRF9vUnlxQXk4RWIzakw5SFV1WkUwMHJhcU12NVRQaDZYMUN6ZnVhZlJkbmJvWmsyQlVCamMzRk5LNU83d3p6NmpQelhxbGR4dGJJekM2TXFCWnZkNHRUc1o2UUtTejJLNWVQZ2x3SVRhZl80R1hfNExFYXctUHJDNko5UlhJbld4cXJ6SDBoQkdTcjhVZW45amFOUXhFbHhaZlBfaFc5NmNxZ9IBgwJBVV95cUxNaHFEMDVnM1JWM1V4SkJCWGFDaHRsTG95YkxaN1VmSHB4eFRYVXFGay1ITUhqQnRNRzRETTRhVVFvLVBpdE5ZMEhSb2JtLTRGcDQ3d1NjTWFfci1tSnBienRiSFZBNHM0eHQyYzJqWUU2X3RPdjJUTGtmZ1ZFTFA1Y2dVeU9NS1QtbEhrZW1YOEpnemtoWk1vQnhXcGsxZlNwWnR3WE5LeW0yYXBpRGdHRTZYZVh2d2hlemdlQkFteVppa2tyeEhXakhZSVE0c2NGYTdTamFVZTNsOVVLcjdDMVhabUpjVFRyRWVVb2ZoTlJ0elBnOS13SmM1ZmdkU2VxMndv?oc=5",
-      "source": "ET Auto",
-      "pub_date": "2026-12-23 01:12:00 UTC",
-      "pub_timestamp": 1797988320,
-      "description": "Electric bus penetration touches 10% as govt schemes drive fleet electrification: Hanif Qureshi ET Auto",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
     },
     {
       "title": "Hyundai launches new hydrogen intercity bus in South Korea",
@@ -326,6 +313,19 @@
       "badge_color": "amber"
     },
     {
+      "title": "Transerco replaces diesel buses on six Hanoi routes with 57 EVs",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3luOGJwbHhZY0xiU2d6UWtUdUtpV0llTHEzSkZES3JXdnlZU1U0emh2dFJnamFZQ2JUTW81VFFBT1YwTjV3Wkp5ckwybk1NVFBaN3U4cDZDalN3RnU2MXU5T1MxdkMzQTE2MjhMQ1JadENmVzk0ZlkyZGpxUF91UlVycmhLdmtrNW9BQ3FHSUZSQ0NIOHBEVExMVHZ2TTM2WDU0?oc=5",
+      "source": "electrive.com",
+      "pub_date": "2026-12-21 17:30:00 UTC",
+      "pub_timestamp": 1797874200,
+      "description": "Transerco replaces diesel buses on six Hanoi routes with 57 EVs electrive.com",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
       "title": "Kinetic Installs Automated Bus Charging System at Auckland Depot",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmZLemNXRUwxa2ZDQnlkRzdEME9YdGwtbURQNlBwbjh4aW9vaUExUHVOMWVsRG5BZ0FIN3RYelJEYzBCeklqa0ZuVGhCRVV5Rjg5YnUzRHpJZlJIOWpLZTkwUmp1c3V0OFJjbEVjeC1pZ1hrRVpKdXNPeURHdDU3dHZiMGdCYUxjdFE2dlJobw?oc=5",
       "source": "Bus-News",
@@ -365,38 +365,12 @@
       "badge_color": "purple"
     },
     {
-      "title": "Hyundai Motor Launches Country's First Low-Floor Hydrogen Intercity Bus",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNWlrTENucnJ5Nm1nUjZsbHNVNW8zbWg0N2NxUF9zN3VsQk51cG1GdndCTk5IX1RDWjJUUWZlZ0NZSEFka3ZaZG9WSC1qUjVRd21wejUwVkptbThBM1hxNkdoQlpzSHJyeW41NU9xLXpRYm9JdTBfeEk5YnV6UkRZQy0tRUM3MVJG?oc=5",
-      "source": "조선일보",
-      "pub_date": "2026-12-21 07:11:49 UTC",
-      "pub_timestamp": 1797837109,
-      "description": "Hyundai Motor Launches Country's First Low-Floor Hydrogen Intercity Bus 조선일보",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
-    },
-    {
-      "title": "Hyundai Launches Korea's First Low-Floor Hydrogen Intercity Bus",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUdlZzNqNTNnRW02NVRzYmhTTG9pZUJmU1ZyV2lDQVFOM24tMzdDNTRqMWl4Q1NuVHVabWo2Tl9kb2NVQTRZVTZsd2dJdkt3VmtXT2pGYTZvQS1LUUo3YXYwa2pUWkZPRVhJNEtrQ1RYSlI4ZFk0RTdMeW9la2FNdTFjd2VySTlpU21JRTM1dC1HdThNcTNCZ1NKUXEyZkwxTVRB?oc=5",
-      "source": "Seoul Economic Daily",
-      "pub_date": "2026-12-21 00:59:11 UTC",
-      "pub_timestamp": 1797814751,
-      "description": "Hyundai Launches Korea's First Low-Floor Hydrogen Intercity Bus Seoul Economic Daily",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
-    },
-    {
-      "title": "Hyundai Motor Launches Wheelchair-Accessible Hydrogen Fuel Cell Intercity Bus in South Korea, 1,130 km on a Single Fill",
+      "title": "Hyundai Motor Launches South Korea's First Wheelchair-Accessible Hydrogen Regional Bus, 1,130 km on a Single Fill",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XWUcxQk9zZHNJZXB3VmE4S1B6N3dNN2g4aVJrbzBfSEVla1BlNTJfRVVBMjVhZjdJTkpiSmc1eGxyLXpLcDlzc21pOHlfdVZKNFZBeGxObXJJV1JnNlVYeFJrM0hUeUQ3WXZYVDJZaG1FTU51NFE?oc=5",
       "source": "BigGo Finance",
       "pub_date": "2026-12-21 00:55:00 UTC",
       "pub_timestamp": 1797814500,
-      "description": "Hyundai Motor Launches Wheelchair-Accessible Hydrogen Fuel Cell Intercity Bus in South Korea, 1,130 km on a Single Fill BigGo Finance",
+      "description": "Hyundai Motor Launches South Korea's First Wheelchair-Accessible Hydrogen Regional Bus, 1,130 km on a Single Fill BigGo Finance",
       "image": "",
       "category": "Hydrogen & Fuel Cell",
       "category_vi": "Hydro & Pin Nhiên Liệu",
@@ -404,12 +378,12 @@
       "badge_color": "sky"
     },
     {
-      "title": "Hyundai Motor launches Korea’s first low-floor hydrogen regional bus",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY1o5TGZ0aWxhR24xMEZRNTF2Nkw3ak00V3BFSUJSY290aXRLb1FQUnlVRnk5TzRGbG9KQ3hicVJPRm95MjBTYkhpNlBaXzlFamR6WnZZMmJrWncybTF4dHhpMnpkZHZCN2h3Qkc5VE5XbXgxeFJzUzJsV29rM2x5YXlB0gGWAUFVX3lxTFA2dlhZeGIzNnNkT1JSU1p3TC1JQmx5cnRLWEtvSkNrRHhlVi1DOXVaNXduajRrT1g5UlZRSWg5WGVidk5GS2NBcVJWYmVKVy1HY1QtMDhZTXA0WUNtbnItaTBkTDVNTTJmMExfV2VGeGNZeFRsbXlEYlQxaTNjai1oTEtBY3NxZWs1MHpKamRxbTRMcGVvZw?oc=5",
-      "source": "Chosunbiz",
-      "pub_date": "2026-12-20 23:56:00 UTC",
-      "pub_timestamp": 1797810960,
-      "description": "Hyundai Motor launches Korea’s first low-floor hydrogen regional bus Chosunbiz",
+      "title": "“Up to 1,130 km on a Single Charge”...Hyundai Motor Company Launches a Hydrogen-Electric Low-Floor Metropolitan Bus",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BR3VEbkdpY19MZWtHenQ3ekFoT0hxSldjZ09sMWpucUVFS0NzSFdOZWxvQm5tM1RXSWhXTmUxNEVsenE0d3ozQ1VueVNzVWRJX2x3?oc=5",
+      "source": "매일경제",
+      "pub_date": "2026-12-21 00:23:44 UTC",
+      "pub_timestamp": 1797812624,
+      "description": "“Up to 1,130 km on a Single Charge”...Hyundai Motor Company Launches a Hydrogen-Electric Low-Floor Metropolitan Bus 매일경제",
       "image": "",
       "category": "Hydrogen & Fuel Cell",
       "category_vi": "Hydro & Pin Nhiên Liệu",
@@ -417,12 +391,12 @@
       "badge_color": "sky"
     },
     {
-      "title": "Hyundai Motor launches Korea's first low-floor hydrogen-powered intercity bus with 1,130-km range",
+      "title": "Hyundai Motor launches Korea's first low-floor hydrogen intercity bus with 1,130-km driving range",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rU1ZFYUxJMzlNYzNocWIzTF8zTVE1Z0YzaXlRb2Zub1FLQm5SbGpiNkxQRDdVVFJuRE1aN3RGdEZhY0RrWHh6al9RN2JBa29JckViLWd4UVVyVXhqcTJfTU15MzVhNHBtTFdzZXBMU3o?oc=5",
       "source": "머니투데이",
       "pub_date": "2026-12-20 23:40:02 UTC",
       "pub_timestamp": 1797810002,
-      "description": "Hyundai Motor launches Korea's first low-floor hydrogen-powered intercity bus with 1,130-km range 머니투데이",
+      "description": "Hyundai Motor launches Korea's first low-floor hydrogen intercity bus with 1,130-km driving range 머니투데이",
       "image": "",
       "category": "Hydrogen & Fuel Cell",
       "category_vi": "Hydro & Pin Nhiên Liệu",
@@ -456,19 +430,6 @@
       "badge_color": "amber"
     },
     {
-      "title": "Transerco has put 57 electric buses into operation on 6 routes in Hanoi.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUVDSlA2azRFWVUxRnYtZU43ZHloVHc2OGlOUzk0WV9vZjUxX3pEV2wyOW1lTDN2R3NZMFBaUmtaZWtqdHJzeGlOQ2dIZEIweW40UXowenpURnBhVnlvX25SaWpYaGZScHJOcGxhQVR2T3VOWEtEUXJQVDRwNGNRMzlqbFVDcmtNRWZMY2hoSFpyZzRXeUE?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-19 08:00:00 UTC",
-      "pub_timestamp": 1797667200,
-      "description": "Transerco has put 57 electric buses into operation on 6 routes in Hanoi. Vietnam.vn",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
       "title": "MAN to invest €1 billion in Germany, securing jobs and production sites until at least 2035",
       "link": "https://www.sustainable-bus.com/news/man-truck-bus-invest-1-billion-germany-secure-jobs-2035/",
       "source": "Sustainable Bus",
@@ -480,19 +441,6 @@
       "category_vi": "Quản Lý Đội Xe & ITS",
       "category_id": "its",
       "badge_color": "amber"
-    },
-    {
-      "title": "Da Nang promotes green transportation and develops charging infrastructure for electric buses.",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOWtHUjhTNERGRzE0b1RSelNlNlZSZkVJdWRJOEcwYlo2TUJ4dnRQMko5Z0JhNEpKTkM2WkZWN1FXaDRPekJKV05iRDJXb0d3cG4zUXVKR21lLUJ2bVpyMWFMNlFfNVA0THBNRnlHWWNMakZPbmttUE5SeHJOQkhPaEpCaEQ3Z2plcWYzMXRuU21TaWhLVmwxbnBkSnNpZlk?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-18 04:13:09 UTC",
-      "pub_timestamp": 1797567189,
-      "description": "Da Nang promotes green transportation and develops charging infrastructure for electric buses. Vietnam.vn",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
     },
     {
       "title": "Vietnam: Kim Long Motor starts fulfilling 600-unit e-bus order from Myanmar",
@@ -519,6 +467,19 @@
       "category_vi": "Xe Buýt Điện",
       "category_id": "electric",
       "badge_color": "emerald"
+    },
+    {
+      "title": "Pasadena Approves New Hydrogen Bus Refueling Station",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeWxBSGdYRUxQa3hlbjlPbnVaVURjT0dLZUgzbHNxNklFMi14UWh0b1d5cEhOcFZBM2ZJamZINnRwajhKXzAydjl6RXZJQ0RCY1k4QmhreDZ5eXJrZlc2ZFlWcXdZOTBsOWxTOVVoaGxvTmwwYnRMWVpzY2tjMWRYbm51UUFPTUI5NjFGRjVieUJkaWwtNU4yMXJpNG54VFU4TUlZdzluV1JTaWVXekFCMVZLQmtjZTFRTzhuNWRIMEUxQjRTUURLU0t1QVpvQWJtN0F1MDF5aw?oc=5",
+      "source": "Fuel Cells Works",
+      "pub_date": "2026-12-16 08:00:00 UTC",
+      "pub_timestamp": 1797408000,
+      "description": "Pasadena Approves New Hydrogen Bus Refueling Station Fuel Cells Works",
+      "image": "",
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
     },
     {
       "title": "Oman to test a green hydrogen-powered public bus",
@@ -573,19 +534,6 @@
       "badge_color": "blue"
     },
     {
-      "title": "Following the electric bus fire incident, infrastructure and vehicles need to be reviewed.",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMVhsaUhWeWdiVFM1R2xDak1NZmtoUG9kZi15QmlEdHozZmZITktzeXBiQ2t1enoxMHJ1QU50WEdiX21KN24wa2dNRDJfVDlrUkp2NEJhcHFVeUJuMjlkOGFBWWd3elRNOVVFdGllbXlkQjdYUU5mU3E0Q182ZUlielAxbGlWeXdqQ1JuMQ?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-15 10:08:02 UTC",
-      "pub_timestamp": 1797329282,
-      "description": "Following the electric bus fire incident, infrastructure and vehicles need to be reviewed. Vietnam.vn",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
       "title": "Seven people vs. 2,500 buses: A surprisingly small team behind Ho Chi Minh City's bus network",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU1JYUEU3WHY0cF9sUm15Y0QxZUx2RHUtV1UwVnhhaXRwa2ZLOGlvWHZRV0JibE1LN09hVkktSDhFeldTWDFBSFQtT1hKU3RMVW1nOUJQcnNfMGxsWnJTYi11UllrQklEQW15SXY3VlhLWkxyamZaOEYydFlKU3lfUDJaMVliTzI0RTNZMU9EYzJJMFVCQVVkdTRMQUhxdUlVc2E0WlBBSDJ0bzNBbzNpZ2JLeWZQM3h3d1E3LW5DNTEzVkpfZXVlNHN5cV9FOFl2RHc?oc=5",
       "source": "Tuoi Tre News | The News Gateway to Vietnam",
@@ -612,12 +560,25 @@
       "badge_color": "emerald"
     },
     {
-      "title": "India: Switch Mobility secures an order for 593 electric buses",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWRFNG1KSHltSml2M2FmV1ZTS1psd2NrMXdTRW1TYnY2alJZandDMUd2c3JfOWl6bmxKdHZGeEt6amxjS2RONUFoVngzTG81Um5QVjM3R3BBTGszbEQ5R2p6UUVHMHVzdmVxQV9XSE1kbWVXVzNSWUNaRkEyb1M3RmFJZnB1emNSN1M4MWRRR2U4V1lxSDJmM2NHNjR0Vmw1?oc=5",
-      "source": "electrive.com",
-      "pub_date": "2026-12-11 08:00:00 UTC",
-      "pub_timestamp": 1796976000,
-      "description": "India: Switch Mobility secures an order for 593 electric buses electrive.com",
+      "title": "Following the electric bus fire incident, infrastructure and vehicles need to be reviewed.",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMVhsaUhWeWdiVFM1R2xDak1NZmtoUG9kZi15QmlEdHozZmZITktzeXBiQ2t1enoxMHJ1QU50WEdiX21KN24wa2dNRDJfVDlrUkp2NEJhcHFVeUJuMjlkOGFBWWd3elRNOVVFdGllbXlkQjdYUU5mU3E0Q182ZUlielAxbGlWeXdqQ1JuMQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_date": "2026-12-14 08:00:00 UTC",
+      "pub_timestamp": 1797235200,
+      "description": "Following the electric bus fire incident, infrastructure and vehicles need to be reviewed. Vietnam.vn",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "KIM LONG MOTOR delivers the first batch of electric buses under a contract for 600 luxury vehicles in Myanmar.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkVpbktGWE00YzVOYU1jZWNCZUQtbVQwX0xYRVh0cTJ5MXBnZlQ3bWowcVNKcGlOMmIxeEVjWFBpMzNSdXI2MkQ0SzJkRUdPbmZYaXVMSWkxUkdYdFlkVk9WcjJWY3Uwc3VZbWhOdTN0YVJKVVN4MVRKUVlJRTFoMFhnRTRHWFhsSW8wSDg3VUNoanNnYi0zUFprb2VraU9uT2c5cDJwcVBURHhPNkE?oc=5",
+      "source": "Vietnam.vn",
+      "pub_date": "2026-12-12 08:00:00 UTC",
+      "pub_timestamp": 1797062400,
+      "description": "KIM LONG MOTOR delivers the first batch of electric buses under a contract for 600 luxury vehicles in Myanmar. Vietnam.vn",
       "image": "",
       "category": "Market & Tenders",
       "category_vi": "Thị Trường & Dự Án",
@@ -912,7 +873,7 @@
     },
     {
       "title": "VinFast eyes capacity expansion on 4-wheelers, puts e-bus business on hold",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSVlEWTZLalRFUHpvX004bG5yRE02TlU3bU81emZucFNXelZiSDJGYmZIUHlMQXRPQ1R5ZkpvemJUSFdGNU80aDJGaW9RS0w0clpwaF9NdVVGMkxRbGtQQ3ZEbEFoSjRseTdNa0JQVVdvcko0NTFGWjdubTVudXhBLTZmQ2dUQkhpOGpjSmhHOXFMOXdqZmlSZzU0Y0VoUVVNc1ptR0hOZEZMdjJYMHpkNVdYZXVJTjNDLVpMd2kwUWd1b3U2MFZuek80bWhfd3E4ZkVjOWJ3blRJYkpleDAxMFlrVEVRc0ZHRUY3OVB3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSVlEWTZLalRFUHpvX004bG5yRE02TlU3bU81emZucFNXelZiSDJGYmZIUHlMQXRPQ1R5ZkpvemJUSFdGNU80aDJGaW9RS0w0clpwaF9NdVVGMkxRbGtQQ3ZEbEFoSjRseTdNa0JQVVdvcko0NTFGWjdubTVudXhBLTZmQ2dUQkhpOGpjSmhHOXFMOXdqZmlSZzU0Y0VoUVVNc1ptR0hOZEZMdjJYMHpkNVdYZXVJTjNDLVpMd2kwUWd1b3U2MFZuek80bWhfd3E4ZkVjOWJ3blRJYkpleDAxMFlrVEVRc0ZHRUY3OVB30gH0AUFVX3lxTE81MWtyZ3RxS3NOSkMwVXB5QlpNWEgzQjNBRmlPd1hPSlJlOWRLbUM4d1dMRFkwaGtFWm9OdmF2cXJoNUN1TnhJS0JCQTJ3RjNBOHFQWV9nWlBjbXRpZUNZWktUNnVYNjBLekNZek1KbHAxZ1FpaW9wbkhULVZDeEhRZ0RpbDl2Sk1mLXpkRjFIVXVVNmY1X1hNMEx5bkR3NllCaWtLSmh4ZjJUVHQ0UHFNMGhsZkdRRWZmckpiYVlQZGxkTnhVb1F1Q1Q3SGNrZUx5ZUFfRnFkOUNXTFI2ekNqOGloeUQ2NnRFSUJkNG5DdVdBSFA?oc=5",
       "source": "BusinessLine",
       "pub_date": "2026-11-22 08:00:00 UTC",
       "pub_timestamp": 1795334400,
@@ -1052,6 +1013,45 @@
       "category_vi": "Xe Tự Hành & AI",
       "category_id": "autonomous",
       "badge_color": "purple"
+    },
+    {
+      "title": "Sacramento Transit Awarded $57.7M for Hydrogen Buses",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNS1hqVXRRc3dmcjFyZ2hXakpPU2ROcll0Z01JanJCMEtiUlRlQk5ZOTE3dFI0aVZYU0k2dmtEalhqejByNVg3SXVfbEwtS2sxYW5vZWxnR1ZyZVFYWmhER2hQZ0l5TEhxdzJZbTlLOVRUV2M1ZXN6YzVHN2V1c3NuVm9sbmItSF82aFBHLVlFR1VINFpuWW9qSkh3SlFpUnozX3VHSElqbGZvNU1XYkp0ZzRSOFJBSVVVQVlIQ0U3d0dsU2s5enVCaXE3UHpKWFo0M0lxdEpSQnB1VDBJMTFNZnVJREw1MXhxeFN4amZObXJRQzh4N19j?oc=5",
+      "source": "Fuel Cells Works",
+      "pub_date": "2026-11-18 08:00:00 UTC",
+      "pub_timestamp": 1794988800,
+      "description": "Sacramento Transit Awarded $57.7M for Hydrogen Buses Fuel Cells Works",
+      "image": "",
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
+    },
+    {
+      "title": "Over 75 zero-emission buses and transit vehicles funded under California's new $1.3 billion transport programme",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDdMMEQ0bU83MzF6TFpLU2FYUGNzbUVsdTlUeHNyQkpaVUdUWUxMVzNUV29jbE5WVU9wY1Q5OWY2OVZjRnNkSnkxcnVPMm82WFZoV1F3U2NzYVJoLXZMNzVIajJrbmlJQS1CN2JNbm9XUHVnZm93akpUMTVDTHdQV1FxOUdrWk1ITHBwREZTSUJCQVU?oc=5",
+      "source": "Sustainable Bus",
+      "pub_date": "2026-11-18 08:00:00 UTC",
+      "pub_timestamp": 1794988800,
+      "description": "Over 75 zero-emission buses and transit vehicles funded under California's new $1.3 billion transport programme Sustainable Bus",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Volgren delivers 95 electric buses to Transport for NSW",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWEZMRG82S1RKYWZESU5LT2gzdHhZZUY5dGhSa1duRWFvZzJEWmp5bWtpVWNOUklQNl84X2NnOHloR1FzazEyRjhKV3NHU2dKaURmaVJDeEJ4ak9NNWpkUU53RzRxa1ZKVi1oZEZ2a0hoM01HSVNwdy1WWlJRbHE1dFdSRGY2UDhzWV9tSnBERHBZbDc4VFh3aQ?oc=5",
+      "source": "electrive.com",
+      "pub_date": "2026-11-18 08:00:00 UTC",
+      "pub_timestamp": 1794988800,
+      "description": "Volgren delivers 95 electric buses to Transport for NSW electrive.com",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
     }
   ]
 }
