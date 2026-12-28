@@ -1,18 +1,44 @@
 {
   "metadata": {
-    "last_updated": "2026-12-27 04:38:15 UTC",
+    "last_updated": "2026-12-28 05:00:21 UTC",
     "total_articles": 80,
     "sources_count": 6,
     "stats": {
       "total": 80,
-      "electric": 38,
+      "electric": 42,
       "autonomous": 6,
-      "hydrogen": 16,
-      "its": 9,
-      "market": 11
+      "hydrogen": 13,
+      "its": 7,
+      "market": 12
     }
   },
   "articles": [
+    {
+      "title": "PMPML rolls out driver safety system across 1,000 CNG buses following South Delhi bus disaster",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNEJJanhPQVlZWF9jS3YxRVV6QmEzS3VRRjdsOGVSLTVualNjUVJ6ZVQtOWtjZk5zc3N2YzJQaHB1Y2poRWxsR2wzSlVlY2M2YnZhSHFMREZrZ1JWenI1QkU0R1dwNURYcVJianJkdlpaaTFBdXUwWUp6STM0dUJDanJmUXJYdU1aQlBYMjJlbzRsLTU1SklGdGd1SW9IdXZWX0JjTDkzZXEzVGo1N2w2ZVJkaURMOWR4dzh2bG1WczM5MEVOZ1Zz0gHXAUFVX3lxTE1BWl9RTkZyN3hXY2RHVFVLeGJvOURPSFptRVZsc01MUFJpc3JVMlZjZU9Gdks5MF9IeWYxS1RiLVV3c1E3Z1Q3cmdYUDN6dkVHWmdZOF80WWJTcXNyYWNWeGQ3X2xfVktiUDM3eU1sLUVia0ZtX0JsZktZZ3hkOFN6SVFRdkV3UVpfb0ludHg4TUhDQ25yRm5vU0h3YjZ2TUpzS1VaY0xGWDhEelROZzI3VUlSTHMwMjltdmJvNHdqT0wtdm9MVDRtcFAxWWN2bXV4Yld0WmV3?oc=5",
+      "source": "Swarajya",
+      "pub_date": "2026-12-27 12:45:45 UTC",
+      "pub_timestamp": 1798375545,
+      "description": "PMPML rolls out driver safety system across 1,000 CNG buses following South Delhi bus disaster Swarajya",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Green capital finds a road to returns in electric buses",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdWxSV2pTLUdTZDZVTkdmeldEM01Sd1h6djlOeWhlUWxmb19DaEh5ZWZFeFJpcG5sN3BUSWRlSHBzcTBCOHExX0xSM09Cekw1XzJrTkNic3ZBLXBrSzlHajN6SDYxcEtyOGhpZmFtSkdvZnRmRjQzc1MyWXNOX0Z2OXNNdlIyWEdnaXAzbWVpTXpldlZnbm9LamVFcV9oclNFdUpXcURDcEtpb1FBWlREQTF4bkw3VDJ1Q0VvLUhOUUhmSzQxZ1NUdGNLb9IB0AFBVV95cUxON1BVUmRGYXZ6aFNGblR3ZG5tWjJtTFNKMjlRRU1lMy1FWFIwdm0xaXBfQjN3akRYblhtclhqb0pFdHIteTZ3amJJZ3ZxdjBuMlBFTFZCUk45ajh3ZUUtdlB3S3I3aHdJXzB5M0RnOUZhNGlDVEFlR043UlIxeG1BcXVsT2xyMGl6VkQxV2d6cGhWb1ZPZ2JHdVIyRzNNWDh5cnFzbkJhRjhrYk5weHRtRVgwbXlaQURvUmdNVWxMTElOOW1scTVVbkNibmFEdzVu?oc=5",
+      "source": "ET Auto",
+      "pub_date": "2026-12-27 12:14:41 UTC",
+      "pub_timestamp": 1798373681,
+      "description": "Green capital finds a road to returns in electric buses ET Auto",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
     {
       "title": "NCRTC Signs Contract with Amnex Infotechnologies for Intelligent Management of Electric Buses Under PM-eBus Sewa",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYU90V25hX016bG1lNDJfdG9IS1VRRnNDWUVaaTZpYlRRelhFX2VOTEJjNjF2WFk2OEdkUUxzRWdXbTZHOFQzWkU5b0lKREIwZm9zTXY5cUI5T3pYd0tDbHZpekpiWFZiYldELVJmZ3NSajdYZWFma0pZeEtBdEdqamxfTTYxblhOdm82R3hSUGFjVHVU?oc=5",
@@ -53,6 +79,19 @@
       "badge_color": "emerald"
     },
     {
+      "title": "NCRTC signs 10-year contract for unified system covering 10,000 e-buses across 100 cities",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOR0s5Q0hmMnQxZEhXazRoYmotRmVMN1JnTWZUVWt3aGVfRV9rZnUzQlFLa1NBblRwdUhrcDRsVnE1ZzBGQmV1YUtnSFBwajhjNmFuSVBrWmw0cVFjc3o5bzdmTFJ3ZEpONl9nSEoxQVo3TEZsYS1RZVF3cGJkN3h2NHo1eXVRNDJNTGVjWEZVdGpVUENVaW1jRkdlMUVaY0ZPcVN1aE9tX1lzT3kyd1F0Nkllc19oSXg4SE50ZU5zUE9ZTEFrOFRaV1NmaXdsYVBFa0FGejZlclB6RzBYbzVfdEtzTUFUM3ZMYV9QSU80eG41cUVXMXdr0gH8AUFVX3lxTE1nZUJjWUpycFpXejJleGNIZmpLWTRYc19RVDJtclBzZG1UbFdDWDJaVTlXRV9Rc1lIaWloZnphUnZPWloxZjI5dVUtT3dVUUR5MzBUVk40NmVPTlVpdklweFR6aUxDTkMzUG8zeDlLdWhUNmVDWTV6ZGdvcUZQQ3lXRHlOV2dURS00dl93U0w0U29STmU3RFNpVkJBWl9vSmFRT3E5UklEYWNFZTh6QS03YjV2d2JaalgyVDFrR1h0aVVsNFBvYUwwWTJIaE1QTUU5cjJvTnh2Z3RmeHFWSXNGVWlsd1k3dno5a2d2MmYyeXV0RXFoZjFCQnBFSA?oc=5",
+      "source": "ET Auto",
+      "pub_date": "2026-12-26 02:21:00 UTC",
+      "pub_timestamp": 1798251660,
+      "description": "NCRTC signs 10-year contract for unified system covering 10,000 e-buses across 100 cities ET Auto",
+      "image": "",
+      "category": "Market & Tenders",
+      "category_vi": "Thị Trường & Dự Án",
+      "category_id": "market",
+      "badge_color": "blue"
+    },
+    {
       "title": "Public transportation is gradually becoming a way of life for people in Ho Chi Minh City.",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjlzREt3emZWbEU4ZFVhYlJtSFlKY2p3cmp0NEVWQUlyeXJ0MW5lTHhHcGctZmVwRkYtUDJCNGNEanVFbFpield4a3ZXUmlMU3VzNXVKeTY4V05hQVIyS2h5c21zQ3dzZ3NqZ2ZheUl1WE0zTTdSSExoZTd5NGhkckhYZkxONFQwOGdhd2Q4Yw?oc=5",
       "source": "Vietnam.vn",
@@ -79,25 +118,12 @@
       "badge_color": "emerald"
     },
     {
-      "title": "Mid-Capacity Transit Reshapes Mexico's Urban Mobility",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTdSUjNkSGRENEhsYnR4VEUzcm9NS3p4RGtRZ1l4YV9RSDFNeEpHcktIWHpkVHdmNVhQRlJZek1iempHNVBCS1ZhQ3RRYXh2TlQ4NHNIOXEwQmVvTlB0dFgzX3ZMZUJZSjhrZm9HR1R2RDZpSnNOeUdNOXBLT1B4YVphaV81TmtlSWhfdkhHRWZaVzBCWW5VeHptVTRXWUsyNUE?oc=5",
-      "source": "Mexico Business News",
-      "pub_date": "2026-12-25 00:44:24 UTC",
-      "pub_timestamp": 1798159464,
-      "description": "Mid-Capacity Transit Reshapes Mexico's Urban Mobility Mexico Business News",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "JPJ Approves Malaysia’s First Three Diesel-To-Electric Bus Conversions",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUhxNG9tS0Fsb0VvcVVEUlFZeU1Yd2dYTDNHWGpBMnJpMVpqWlhGVGE0bG5tRkJDQ0RWeUxOZG9YY1NySnBzX1pMSG93dTJlbi1YVVBKZEd2dXpoZG5sVFlRUmRNQVJocW1tbV9CM0U0SXRqMVRuelAyOGROQ1pXS3VKbUdkOExucTI4T04xVUQwS3NUbXpLN1AyZkdRR0xDWGhJNFRTSThWZVg4VkZLdC1EQms?oc=5",
-      "source": "BusinessToday Malaysia",
-      "pub_date": "2026-12-24 07:13:42 UTC",
-      "pub_timestamp": 1798096422,
-      "description": "JPJ Approves Malaysia’s First Three Diesel-To-Electric Bus Conversions BusinessToday Malaysia",
+      "title": "APSRTC to operate over 7,500 special bus services to meet Sankranti rush",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcm1FSzNaS3hXWkNsLXFpZy1uTVF0SVI2cUkyU1ZOa0dFTGhJcHZQYmFtM1hsVWNzeGJ3eGFMbXNkbWplMmtGOEVLUzU5TFZ2ZU1lZ3ZGZHN6S0FPTE9IUDVJRUo5VHpaMWN2Y09CWGZudU5hd1ZpYTdlQmhsakdXTVNTZktGT1pwR3VVSlhqUFgzeUZ1RUJ2OUpfVXQ5aE9rcjlsYjZIR0hBaEhRZGJ6R0k5U1BFLU9KQTR5WW5qY2lteklFSUF6ZEZESy1XVDIyQndLVThmUDZBSm0teVVZUdIB5gFBVV95cUxPUERCWXNOZmpjYjJJTHBaMmpkQlhfZXdfZzQ4bTF0Z3UtMVZ4WHcyc1Frb0QwS3k4NXJGZm01QW1zUVF4VmZpZ2RKd3Z4QlJhcUpZc1Jid3I3Y0FubEdNUEpOU1E3RjRYSGZmN2hJVk9FSncwc3FYSmRNdE02d2ZfcndGempDM1U3RGRIN2VaZXZZbUpCZDVzdGlHVTFSU0FJbHJDQlQySUgwS1pBa0tOSTBtd0pVT3hHZmFSdjRVY3l5dVZHMTdfeVoxaGxwbTRGTzdCb1lYV1Z2MS1JTzlUYzVkVEo4UQ?oc=5",
+      "source": "ET Auto",
+      "pub_date": "2026-12-25 04:58:00 UTC",
+      "pub_timestamp": 1798174680,
+      "description": "APSRTC to operate over 7,500 special bus services to meet Sankranti rush ET Auto",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
@@ -137,19 +163,6 @@
       "pub_date": "2026-12-23 14:15:10 UTC",
       "pub_timestamp": 1798035310,
       "description": "57 electric buses replace diesel models in Vietnam’s capital EV Infrastructure News",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Auckland depot upgraded with automatic overhead charging system",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmVLQWJreFVmR3pydU1CMEt5VFU3U0JsTUpwOVFnZHAwLWNvcG5uamw5cXl6RjVIa290aUdpdDBQa3kwVVFSVEQ5RF9lTlN6UHAwRjJVMHFlSUF6bE5YM2Z4dkl4b1BJT2tKeHFDT3FRQ3pVbkQtZmh0V0lXUERma2p0VEVVUDhXYzc1YUdXYlNTSkhTSG93Rng1ZHpKRUFJTzJv?oc=5",
-      "source": "electrive.com",
-      "pub_date": "2026-12-23 11:05:15 UTC",
-      "pub_timestamp": 1798023915,
-      "description": "Auckland depot upgraded with automatic overhead charging system electrive.com",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
@@ -339,19 +352,6 @@
       "badge_color": "emerald"
     },
     {
-      "title": "Hanoi accelerates the greening of its bus system.",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSzRRWHY2V3g0ZHAtZEYwZ2NuSkxXTGhHSGhNNnFqMF9sM0ZYQlZrTjZfazJ5S293RFMyNS1jbWxBX0NzWXJMMTRVOVloU1FQTlQtSE81WGduNjRNLVZubldqdFFwOGloRUNwSFZpRy1Fbi1mLU9SSF80Ymo2aTlhX1lUMA?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-21 10:42:49 UTC",
-      "pub_timestamp": 1797849769,
-      "description": "Hanoi accelerates the greening of its bus system. Vietnam.vn",
-      "image": "",
-      "category": "Fleet & ITS Tech",
-      "category_vi": "Quản Lý Đội Xe & ITS",
-      "category_id": "its",
-      "badge_color": "amber"
-    },
-    {
       "title": "Hamburg’s VHH terminates autonomous shuttle project ahoi as eVersum fails to deliver vehicles",
       "link": "https://www.sustainable-bus.com/news/ahoi-project-vhh-mobility-driverless-shuttle-terminating/",
       "source": "Sustainable Bus",
@@ -365,38 +365,25 @@
       "badge_color": "purple"
     },
     {
+      "title": "Vietnam's Kim Long taps BYD technology in new battery plant",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXNqZlNZUmhSb1FkcGlLTGg3Z0hsUXRUVmpYRnRLUncyekFXcnZ6X2FXNVFsaExJQUdSbE14dmJGbXh2N182bDRJSlVYbGFPd2c5WWpaR3I4QU9OZXlyczEzQTNIVXJZT1lzUE1rTldzQ2hKcG9wOFdTZ0c1Z01QUk54YXNkOTNubTVhMDkzTEhSWmxJcGwwVDU1cFR0N1Nncm9GNnIzMko3V29HbTYtTmdKV0VJTkpUX1hCaVlsWQ?oc=5",
+      "source": "Nikkei Asia",
+      "pub_date": "2026-12-21 05:27:00 UTC",
+      "pub_timestamp": 1797830820,
+      "description": "Vietnam's Kim Long taps BYD technology in new battery plant Nikkei Asia",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
       "title": "Hyundai Motor Launches South Korea's First Wheelchair-Accessible Hydrogen Regional Bus, 1,130 km on a Single Fill",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XWUcxQk9zZHNJZXB3VmE4S1B6N3dNN2g4aVJrbzBfSEVla1BlNTJfRVVBMjVhZjdJTkpiSmc1eGxyLXpLcDlzc21pOHlfdVZKNFZBeGxObXJJV1JnNlVYeFJrM0hUeUQ3WXZYVDJZaG1FTU51NFE?oc=5",
       "source": "BigGo Finance",
       "pub_date": "2026-12-21 00:55:00 UTC",
       "pub_timestamp": 1797814500,
       "description": "Hyundai Motor Launches South Korea's First Wheelchair-Accessible Hydrogen Regional Bus, 1,130 km on a Single Fill BigGo Finance",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
-    },
-    {
-      "title": "“Up to 1,130 km on a Single Charge”...Hyundai Motor Company Launches a Hydrogen-Electric Low-Floor Metropolitan Bus",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BR3VEbkdpY19MZWtHenQ3ekFoT0hxSldjZ09sMWpucUVFS0NzSFdOZWxvQm5tM1RXSWhXTmUxNEVsenE0d3ozQ1VueVNzVWRJX2x3?oc=5",
-      "source": "매일경제",
-      "pub_date": "2026-12-21 00:23:44 UTC",
-      "pub_timestamp": 1797812624,
-      "description": "“Up to 1,130 km on a Single Charge”...Hyundai Motor Company Launches a Hydrogen-Electric Low-Floor Metropolitan Bus 매일경제",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
-    },
-    {
-      "title": "Hyundai Motor launches Korea's first low-floor hydrogen intercity bus with 1,130-km driving range",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rU1ZFYUxJMzlNYzNocWIzTF8zTVE1Z0YzaXlRb2Zub1FLQm5SbGpiNkxQRDdVVFJuRE1aN3RGdEZhY0RrWHh6al9RN2JBa29JckViLWd4UVVyVXhqcTJfTU15MzVhNHBtTFdzZXBMU3o?oc=5",
-      "source": "머니투데이",
-      "pub_date": "2026-12-20 23:40:02 UTC",
-      "pub_timestamp": 1797810002,
-      "description": "Hyundai Motor launches Korea's first low-floor hydrogen intercity bus with 1,130-km driving range 머니투데이",
       "image": "",
       "category": "Hydrogen & Fuel Cell",
       "category_vi": "Hydro & Pin Nhiên Liệu",
@@ -415,19 +402,6 @@
       "category_vi": "Hydro & Pin Nhiên Liệu",
       "category_id": "hydrogen",
       "badge_color": "sky"
-    },
-    {
-      "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGkxcFVVQmRnZV9oUjdEUVZpZmFOMWVUNm42N0QwWjJqeHUyaHRPaENWNFI3LVZQb3F5cktPeGpJX2lWS2k1OE40ZEVRa2pLMjBOQWZEVFF1eng5OWRJUjFrcWlCWEttQk8xM0k2VEx6TDZDQ3k1cHgzaGtRRl9BS1RQZ0poOFE4UEhWVERYajVQdnNTTGlQeGNnNkVFZG1L?oc=5",
-      "source": "Electrek",
-      "pub_date": "2026-12-19 18:28:00 UTC",
-      "pub_timestamp": 1797704880,
-      "description": "Cincinnati, Ohio deploys its first ever battery electric transit bus Electrek",
-      "image": "",
-      "category": "Fleet & ITS Tech",
-      "category_vi": "Quản Lý Đội Xe & ITS",
-      "category_id": "its",
-      "badge_color": "amber"
     },
     {
       "title": "MAN to invest €1 billion in Germany, securing jobs and production sites until at least 2035",
@@ -467,19 +441,6 @@
       "category_vi": "Xe Buýt Điện",
       "category_id": "electric",
       "badge_color": "emerald"
-    },
-    {
-      "title": "Pasadena Approves New Hydrogen Bus Refueling Station",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeWxBSGdYRUxQa3hlbjlPbnVaVURjT0dLZUgzbHNxNklFMi14UWh0b1d5cEhOcFZBM2ZJamZINnRwajhKXzAydjl6RXZJQ0RCY1k4QmhreDZ5eXJrZlc2ZFlWcXdZOTBsOWxTOVVoaGxvTmwwYnRMWVpzY2tjMWRYbm51UUFPTUI5NjFGRjVieUJkaWwtNU4yMXJpNG54VFU4TUlZdzluV1JTaWVXekFCMVZLQmtjZTFRTzhuNWRIMEUxQjRTUURLU0t1QVpvQWJtN0F1MDF5aw?oc=5",
-      "source": "Fuel Cells Works",
-      "pub_date": "2026-12-16 08:00:00 UTC",
-      "pub_timestamp": 1797408000,
-      "description": "Pasadena Approves New Hydrogen Bus Refueling Station Fuel Cells Works",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
     },
     {
       "title": "Oman to test a green hydrogen-powered public bus",
@@ -638,12 +599,38 @@
       "badge_color": "amber"
     },
     {
+      "title": "Intercity and Transit Bus Market Size, Share | Forecast [2034]",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnQxSmpuS0QwaW51VWhNZmxOdFc1MUpQVVFoUGgxSzlySDBuY1ZrLTZCMUNGQnJIdVBzdEVvNlRmVkVrZzZ2Xzkwa1Atald5VFZ0V0JlUkdmUVdVNUlfRHhUZVVfRHZRTnNNRlVQTUN3aTVzekFNa3lpRnFQMXpXblFfM05lUQ?oc=5",
+      "source": "Fortune Business Insights",
+      "pub_date": "2026-12-07 08:00:00 UTC",
+      "pub_timestamp": 1796630400,
+      "description": "Intercity and Transit Bus Market Size, Share | Forecast [2034] Fortune Business Insights",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
       "title": "Châteauroux launches operation of autonomous electric shuttles",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZWs3VEpHR0xfVlBCdFNHLTl0NzhHUWNZVGVYS3lCQlpGYlJZelkzWW1iQW5YaUxkMXBucU1YUUdJQ0pMc185My0xSmRvVjhXZ0JydEE0T0F6R1pzdjV0T3VtWVU5d2pmVlluWEZDcjBCNVo5ZDVTMU9rVFBiNHVDTm1YNnlhNHNfRFh4T1BwSjhESlhZMk8wZlNpSFY3NzVXeXc?oc=5",
       "source": "electrive.com",
       "pub_date": "2026-12-07 08:00:00 UTC",
       "pub_timestamp": 1796630400,
       "description": "Châteauroux launches operation of autonomous electric shuttles electrive.com",
+      "image": "",
+      "category": "Autonomous & AI",
+      "category_vi": "Xe Tự Hành & AI",
+      "category_id": "autonomous",
+      "badge_color": "purple"
+    },
+    {
+      "title": "Self-Driving Bus Market Size, Share, Growth Report, 2034",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkdVFnbWdzS3l2RW9UejdQOVVrQUhjTjhBV0FVS0FhRWpFR1RTbVllWGdGcHRfcjM4R2loTE5HQ3RESjlJdE5rLVBTODBEa2R5OUV6emJBMlBCTndqdm9FV3k3SWFvSVlvM0RpeGdCajFKNGRpS2t1d1Nn?oc=5",
+      "source": "Fortune Business Insights",
+      "pub_date": "2026-12-07 08:00:00 UTC",
+      "pub_timestamp": 1796630400,
+      "description": "Self-Driving Bus Market Size, Share, Growth Report, 2034 Fortune Business Insights",
       "image": "",
       "category": "Autonomous & AI",
       "category_vi": "Xe Tự Hành & AI",
@@ -742,6 +729,32 @@
       "badge_color": "emerald"
     },
     {
+      "title": "Articulated Bus Market Size, Share | Growth Report [2026-2034]",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiS0wwZmc4cldLVjRpTzg4TFJZYktnQkRNRU1NQ2NLZzhlS3ZzMlk3WGc4NUtvNGExMU1jVUpkdGZOTlpmRHc2RVN3LWlSd2dQSnIxNXRsYlB2dEFtNUZXUXBMLVhoRzRBOVkzaHlIbEd5QjFra1M0Nw?oc=5",
+      "source": "Fortune Business Insights",
+      "pub_date": "2026-11-30 08:00:00 UTC",
+      "pub_timestamp": 1796025600,
+      "description": "Articulated Bus Market Size, Share | Growth Report [2026-2034] Fortune Business Insights",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Bus Air Suspension System Market Size, Share | Growth [2034]",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNThkWVFjNUlCY2ZMempBWWMxQWJ4NHNvRFF5Nkc0M0Q0cHBDV1ZzWHAycXVxRkpXZ2szS0hkMGpkVVI0dXBmS0lKcDA2UXhXNEVzOUZWXzgtcU1iZmFvMnZCZkpWS0NZYmJoVlE1Q3JSV1Z4blZUd3BPQVFEZ09sMXJxYXNjZw?oc=5",
+      "source": "Fortune Business Insights",
+      "pub_date": "2026-11-30 08:00:00 UTC",
+      "pub_timestamp": 1796025600,
+      "description": "Bus Air Suspension System Market Size, Share | Growth [2034] Fortune Business Insights",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
       "title": "The Hidden Challenge of Electric Bus Design",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oOFZHUVpqRkdJM045RjQ4Tzg5eGRabXJKZ24tby1GYzMyNXNfTllTMzJTWGw4SzR6N2U2NjdrTl9zYXk4NHRIcjNuTTVveUs0S3lDbmxiTDBUVjc3aGQ0a0todkQ0M0pKOVBiRV9GTUpYam8?oc=5",
       "source": "Bus-News",
@@ -820,19 +833,6 @@
       "badge_color": "blue"
     },
     {
-      "title": "Self-Driving Bus Market Size, Share, Growth Report, 2034",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkdVFnbWdzS3l2RW9UejdQOVVrQUhjTjhBV0FVS0FhRWpFR1RTbVllWGdGcHRfcjM4R2loTE5HQ3RESjlJdE5rLVBTODBEa2R5OUV6emJBMlBCTndqdm9FV3k3SWFvSVlvM0RpeGdCajFKNGRpS2t1d1Nn?oc=5",
-      "source": "Fortune Business Insights",
-      "pub_date": "2026-11-23 08:00:00 UTC",
-      "pub_timestamp": 1795420800,
-      "description": "Self-Driving Bus Market Size, Share, Growth Report, 2034 Fortune Business Insights",
-      "image": "",
-      "category": "Autonomous & AI",
-      "category_vi": "Xe Tự Hành & AI",
-      "category_id": "autonomous",
-      "badge_color": "purple"
-    },
-    {
       "title": "Barcelona's Hydrogen Buses Work. Its Fuel System Doesn't.",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUVKUExYRFRWZ1ktVXlpa1pPVWRMSUw0dmpyYldCdnZZQkpqenlZcUUydzdGNUZvMHJsS0J6ejc0VWJKTmctdW45b0VheWFvSlRoUmZuRzRNdEdiaTA4OGVkQ2VlcU1QUnlEZFlvZnBCa2g4Q1kzRU90M09VejAzbXF0S2k3dHBhcGp0b2tuWVJQejNnZnE2c1E0V0JpQVJpNWtN?oc=5",
       "source": "CleanTechnica",
@@ -878,19 +878,6 @@
       "pub_date": "2026-11-22 08:00:00 UTC",
       "pub_timestamp": 1795334400,
       "description": "VinFast eyes capacity expansion on 4-wheelers, puts e-bus business on hold BusinessLine",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Weekly News Wrap: Tata Draws Global OEM Interest, Ashok Leyland Eyes Expansion, VinFast Revises India Plans",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZk5VQlRDcHdrZmtXdVU0QmZDaDNBVnJCWUNKQ2xlb3lxTEtXZGlvanFoekdVRGZiZkRHYUNST1kwNWxqV1JWWWRzSHB3OEtuemR3ZGU2eUEwQXJEaTk5UGpkYVg0blFqNVVUcm91N1BXUEJtckpYM25xVGRfU212MzZPVm9fckx4LXpJcFdFVlk1NVR0b0xpZ01EWmpvcHkyT043bWFQaFF2cUxKT2RHTzNXTF9YVjZaQk1hVXVBVW5lc25VYlNoaW5HWktwNm4tOWNsTjJMQk1iUdIB4gFBVV95cUxOZkdxRlBTYXhpNzYyaUFpWlFwamJtc25XYnZjeHA0ZFBtbzM1a3ZYM0N0SzRBcHhpR3BLWVFrYXN2WVFkSUVqVGE4NXY0Yjk0cjF3a0NZWE41LVpyeDd1VUtMTUg2ZUxBYkg1MjZHZGx6dmljNzZ1Z2ZDRDBPWmtIVlhYd0xhQjEtZ214N3VWYVM5ZDl1aU9JN05pNGthZVFyYWZ5VWJFcTV3TGZ4LTdTZndYc3ozRFRHSnNlb29wa3pmejZKeURIbkYydy1SLWJBWVJSYzZac0RVYzE0ZFdnTDZB?oc=5",
-      "source": "Autocar Professional",
-      "pub_date": "2026-11-22 08:00:00 UTC",
-      "pub_timestamp": 1795334400,
-      "description": "Weekly News Wrap: Tata Draws Global OEM Interest, Ashok Leyland Eyes Expansion, VinFast Revises India Plans Autocar Professional",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
@@ -1013,6 +1000,19 @@
       "category_vi": "Xe Tự Hành & AI",
       "category_id": "autonomous",
       "badge_color": "purple"
+    },
+    {
+      "title": "Chiang Mai opens electric tram-style bus service with 15 stops",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuMEVUTzhKaGJNNUVtdTJuc2dHM3Rob0VpUGNoVmZIc1o5eEtDSVoxeHlZVklaNmJGUy1XelYycVBZVFpmR3ZvSmswX3dLSmxCaHlUOW5QbGIzUG1fWVdFUV9R?oc=5",
+      "source": "Nation Thailand",
+      "pub_date": "2026-11-18 08:00:00 UTC",
+      "pub_timestamp": 1794988800,
+      "description": "Chiang Mai opens electric tram-style bus service with 15 stops Nation Thailand",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
     },
     {
       "title": "Sacramento Transit Awarded $57.7M for Hydrogen Buses",
