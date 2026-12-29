@@ -1,18 +1,31 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28 05:00:21 UTC",
+    "last_updated": "2026-12-29 06:08:29 UTC",
     "total_articles": 80,
     "sources_count": 6,
     "stats": {
       "total": 80,
-      "electric": 42,
-      "autonomous": 6,
-      "hydrogen": 13,
+      "electric": 43,
+      "autonomous": 8,
+      "hydrogen": 14,
       "its": 7,
-      "market": 12
+      "market": 8
     }
   },
   "articles": [
+    {
+      "title": "More resources for public passenger transport.",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpM1EwWlhWMGpIbWViWTFBTVpKVHJyZWdZLXliNTZQR3BHUXhxcDRBUU9MNDlnczV1U0d4b01UZnVIaTFNX1RCUnVrRXoxVDVtcFRoVk55cW0zT3RuYUxLZnlZMVlVOXc2NG9TREVYMDdRUFdPLURwTTNVRkg4QQ?oc=5",
+      "source": "Vietnam.vn",
+      "pub_date": "2026-12-29 05:06:53 UTC",
+      "pub_timestamp": 1798520813,
+      "description": "More resources for public passenger transport. Vietnam.vn",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
     {
       "title": "PMPML rolls out driver safety system across 1,000 CNG buses following South Delhi bus disaster",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNEJJanhPQVlZWF9jS3YxRVV6QmEzS3VRRjdsOGVSLTVualNjUVJ6ZVQtOWtjZk5zc3N2YzJQaHB1Y2poRWxsR2wzSlVlY2M2YnZhSHFMREZrZ1JWenI1QkU0R1dwNURYcVJianJkdlpaaTFBdXUwWUp6STM0dUJDanJmUXJYdU1aQlBYMjJlbzRsLTU1SklGdGd1SW9IdXZWX0JjTDkzZXEzVGo1N2w2ZVJkaURMOWR4dzh2bG1WczM5MEVOZ1Zz0gHXAUFVX3lxTE1BWl9RTkZyN3hXY2RHVFVLeGJvOURPSFptRVZsc01MUFJpc3JVMlZjZU9Gdks5MF9IeWYxS1RiLVV3c1E3Z1Q3cmdYUDN6dkVHWmdZOF80WWJTcXNyYWNWeGQ3X2xfVktiUDM3eU1sLUVia0ZtX0JsZktZZ3hkOFN6SVFRdkV3UVpfb0ludHg4TUhDQ25yRm5vU0h3YjZ2TUpzS1VaY0xGWDhEelROZzI3VUlSTHMwMjltdmJvNHdqT0wtdm9MVDRtcFAxWWN2bXV4Yld0WmV3?oc=5",
@@ -30,27 +43,14 @@
       "title": "Green capital finds a road to returns in electric buses",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdWxSV2pTLUdTZDZVTkdmeldEM01Sd1h6djlOeWhlUWxmb19DaEh5ZWZFeFJpcG5sN3BUSWRlSHBzcTBCOHExX0xSM09Cekw1XzJrTkNic3ZBLXBrSzlHajN6SDYxcEtyOGhpZmFtSkdvZnRmRjQzc1MyWXNOX0Z2OXNNdlIyWEdnaXAzbWVpTXpldlZnbm9LamVFcV9oclNFdUpXcURDcEtpb1FBWlREQTF4bkw3VDJ1Q0VvLUhOUUhmSzQxZ1NUdGNLb9IB0AFBVV95cUxON1BVUmRGYXZ6aFNGblR3ZG5tWjJtTFNKMjlRRU1lMy1FWFIwdm0xaXBfQjN3akRYblhtclhqb0pFdHIteTZ3amJJZ3ZxdjBuMlBFTFZCUk45ajh3ZUUtdlB3S3I3aHdJXzB5M0RnOUZhNGlDVEFlR043UlIxeG1BcXVsT2xyMGl6VkQxV2d6cGhWb1ZPZ2JHdVIyRzNNWDh5cnFzbkJhRjhrYk5weHRtRVgwbXlaQURvUmdNVWxMTElOOW1scTVVbkNibmFEdzVu?oc=5",
       "source": "ET Auto",
-      "pub_date": "2026-12-27 12:14:41 UTC",
-      "pub_timestamp": 1798373681,
+      "pub_date": "2026-12-27 12:31:05 UTC",
+      "pub_timestamp": 1798374665,
       "description": "Green capital finds a road to returns in electric buses ET Auto",
       "image": "",
       "category": "Electric & E-Bus",
       "category_vi": "Xe Buýt Điện",
       "category_id": "electric",
       "badge_color": "emerald"
-    },
-    {
-      "title": "NCRTC Signs Contract with Amnex Infotechnologies for Intelligent Management of Electric Buses Under PM-eBus Sewa",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYU90V25hX016bG1lNDJfdG9IS1VRRnNDWUVaaTZpYlRRelhFX2VOTEJjNjF2WFk2OEdkUUxzRWdXbTZHOFQzWkU5b0lKREIwZm9zTXY5cUI5T3pYd0tDbHZpekpiWFZiYldELVJmZ3NSajdYZWFma0pZeEtBdEdqamxfTTYxblhOdm82R3hSUGFjVHVU?oc=5",
-      "source": "Indian Masterminds",
-      "pub_date": "2026-12-26 12:19:09 UTC",
-      "pub_timestamp": 1798287549,
-      "description": "NCRTC Signs Contract with Amnex Infotechnologies for Intelligent Management of Electric Buses Under PM-eBus Sewa Indian Masterminds",
-      "image": "",
-      "category": "Market & Tenders",
-      "category_vi": "Thị Trường & Dự Án",
-      "category_id": "market",
-      "badge_color": "blue"
     },
     {
       "title": "Hanoi to offer 23 days of free bus, metro rides in 2027",
@@ -79,17 +79,17 @@
       "badge_color": "emerald"
     },
     {
-      "title": "NCRTC signs 10-year contract for unified system covering 10,000 e-buses across 100 cities",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOR0s5Q0hmMnQxZEhXazRoYmotRmVMN1JnTWZUVWt3aGVfRV9rZnUzQlFLa1NBblRwdUhrcDRsVnE1ZzBGQmV1YUtnSFBwajhjNmFuSVBrWmw0cVFjc3o5bzdmTFJ3ZEpONl9nSEoxQVo3TEZsYS1RZVF3cGJkN3h2NHo1eXVRNDJNTGVjWEZVdGpVUENVaW1jRkdlMUVaY0ZPcVN1aE9tX1lzT3kyd1F0Nkllc19oSXg4SE50ZU5zUE9ZTEFrOFRaV1NmaXdsYVBFa0FGejZlclB6RzBYbzVfdEtzTUFUM3ZMYV9QSU80eG41cUVXMXdr0gH8AUFVX3lxTE1nZUJjWUpycFpXejJleGNIZmpLWTRYc19RVDJtclBzZG1UbFdDWDJaVTlXRV9Rc1lIaWloZnphUnZPWloxZjI5dVUtT3dVUUR5MzBUVk40NmVPTlVpdklweFR6aUxDTkMzUG8zeDlLdWhUNmVDWTV6ZGdvcUZQQ3lXRHlOV2dURS00dl93U0w0U29STmU3RFNpVkJBWl9vSmFRT3E5UklEYWNFZTh6QS03YjV2d2JaalgyVDFrR1h0aVVsNFBvYUwwWTJIaE1QTUU5cjJvTnh2Z3RmeHFWSXNGVWlsd1k3dno5a2d2MmYyeXV0RXFoZjFCQnBFSA?oc=5",
-      "source": "ET Auto",
-      "pub_date": "2026-12-26 02:21:00 UTC",
-      "pub_timestamp": 1798251660,
-      "description": "NCRTC signs 10-year contract for unified system covering 10,000 e-buses across 100 cities ET Auto",
+      "title": "Hà Nội to offer 23 days of free bus, metro rides in 2027",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTVsR2pPWWNCc0ZJRnVEaHFtMVZ3cDA5cEdYem5ta0lyaGhra04wV3luQURwVGZwOV9tUlVJX2lUVFE5U1NTNHFxakN6YUZISi1heVZFNGxwcTNQV0s4R1ZieDE4RTJIUXdlODUwX2ctWE1CdDJLSzhTa2RVT1M4YnQ5d1dMNENuel9OWHVjLXd5MVl6ZURNS3ZYb0czcDBy?oc=5",
+      "source": "vietnamnews.vn",
+      "pub_date": "2026-12-26 03:05:00 UTC",
+      "pub_timestamp": 1798254300,
+      "description": "Hà Nội to offer 23 days of free bus, metro rides in 2027 vietnamnews.vn",
       "image": "",
-      "category": "Market & Tenders",
-      "category_vi": "Thị Trường & Dự Án",
-      "category_id": "market",
-      "badge_color": "blue"
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
     },
     {
       "title": "Public transportation is gradually becoming a way of life for people in Ho Chi Minh City.",
@@ -118,30 +118,17 @@
       "badge_color": "emerald"
     },
     {
-      "title": "APSRTC to operate over 7,500 special bus services to meet Sankranti rush",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcm1FSzNaS3hXWkNsLXFpZy1uTVF0SVI2cUkyU1ZOa0dFTGhJcHZQYmFtM1hsVWNzeGJ3eGFMbXNkbWplMmtGOEVLUzU5TFZ2ZU1lZ3ZGZHN6S0FPTE9IUDVJRUo5VHpaMWN2Y09CWGZudU5hd1ZpYTdlQmhsakdXTVNTZktGT1pwR3VVSlhqUFgzeUZ1RUJ2OUpfVXQ5aE9rcjlsYjZIR0hBaEhRZGJ6R0k5U1BFLU9KQTR5WW5qY2lteklFSUF6ZEZESy1XVDIyQndLVThmUDZBSm0teVVZUdIB5gFBVV95cUxPUERCWXNOZmpjYjJJTHBaMmpkQlhfZXdfZzQ4bTF0Z3UtMVZ4WHcyc1Frb0QwS3k4NXJGZm01QW1zUVF4VmZpZ2RKd3Z4QlJhcUpZc1Jid3I3Y0FubEdNUEpOU1E3RjRYSGZmN2hJVk9FSncwc3FYSmRNdE02d2ZfcndGempDM1U3RGRIN2VaZXZZbUpCZDVzdGlHVTFSU0FJbHJDQlQySUgwS1pBa0tOSTBtd0pVT3hHZmFSdjRVY3l5dVZHMTdfeVoxaGxwbTRGTzdCb1lYV1Z2MS1JTzlUYzVkVEo4UQ?oc=5",
-      "source": "ET Auto",
-      "pub_date": "2026-12-25 04:58:00 UTC",
-      "pub_timestamp": 1798174680,
-      "description": "APSRTC to operate over 7,500 special bus services to meet Sankranti rush ET Auto",
+      "title": "India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN0VCVUtxSEZtTGVkNEw1dEhJajNZTXhXRHh1ODFrbzIxZ3N0Zl9UZVlTQ3hZS2xRa05TNDdqdktJSlRRZU5kMTBQUC1obG95UFdFeGEzbWVGRHpGN1lNdTA0ZHZXVkJfaHRpNG02NDFUdFBQdGRrVmFTOXVmN0poX0s2eHNQLXNuWG1aWFJuV2xuNWl4dU1sTlFsLVZoZE5HYmw2a2lRdTdhVXlqMzZJSUdSd2FZX0trOU1hTEpUSlVDM0ptXzFkag?oc=5",
+      "source": "Fuel Cells Works",
+      "pub_date": "2026-12-25 08:00:00 UTC",
+      "pub_timestamp": 1798185600,
+      "description": "India’s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes Fuel Cells Works",
       "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
-      "title": "Belize Advances Electric Bus Negotiations with Taiwan",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Za2xEaWhYNzF6YlRiOHBzdGg5eU9sWklqbEYxVkpxajhjTjZpaUVudlhvMnVzU1picEhjQzJNbGd5d3FfZUJCOS1jWFcxTjl3QjJkTE5aOElMdkhPZDdDQTBFTzFTNl9yNzh5MmhtdTRsQ0wzVzJJaTFOejhIZw?oc=5",
-      "source": "Love FM Belize",
-      "pub_date": "2026-12-24 03:27:25 UTC",
-      "pub_timestamp": 1798082845,
-      "description": "Belize Advances Electric Bus Negotiations with Taiwan Love FM Belize",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
     },
     {
       "title": "Broome County awarded nearly $6 million to modernize BC Transit",
@@ -196,19 +183,6 @@
       "badge_color": "sky"
     },
     {
-      "title": "Hyundai Elec City Hydrogen Bus Range 1130km Regional Transport",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWZNNmNYUXVrTFE1ZjMyTmF2djI0alZLcXdfZW4zVG5YbTlTREVWcW1FNlFIeFJlNWNwb0t1T1Zfd0FEN0lFdl9XZTVvVkNWVmZkUllKZUZmdUNWbE9qQXp6X0ZXazVUMVkxZnVqTFdXQXhjQ05TQjUzZkwxNGJqMF9aRmZQUk14MDhDR2hvUEJqWk9sX2hsc0dkVmFFVDc3dWJtRnEzMnMyVVJUTENkMnhabHMzTUtNT1pUYlNaLVRXR01OOVNaWlRB?oc=5",
-      "source": "Fuel Cells Works",
-      "pub_date": "2026-12-22 15:52:00 UTC",
-      "pub_timestamp": 1797954720,
-      "description": "Hyundai Elec City Hydrogen Bus Range 1130km Regional Transport Fuel Cells Works",
-      "image": "",
-      "category": "Hydrogen & Fuel Cell",
-      "category_vi": "Hydro & Pin Nhiên Liệu",
-      "category_id": "hydrogen",
-      "badge_color": "sky"
-    },
-    {
       "title": "Hanoi’s Transerco deploys 57 more electric buses, bringing 2026 deployments to 441 units",
       "link": "https://www.sustainable-bus.com/electric-bus/hanoi-transerco-57-further-vinfast-electric-buses/",
       "source": "Sustainable Bus",
@@ -233,19 +207,6 @@
       "category_vi": "Thị Trường & Dự Án",
       "category_id": "market",
       "badge_color": "blue"
-    },
-    {
-      "title": "Implement the connection and integration of bus ticket booking services on the VNeID application.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcnk4ZFNvWUV5cDg3TUtfUFNwRG9nTm1Tem5KTk1kY3RvX3E2ZDRWVmVoQUhlVnNJbElhektHNHVqODhIM09tT2VPN0FEbDRPMmQ1d0hUbVUteE4yc2F3NngtQS00ZGJ0ZWRoalZ1cXVYb2FMclJsTE1fZVI3Yk5TVHZjTzQxMmJfQ3dScWJONlpXQVdqejItYy1GbTNLQQ?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-22 10:35:00 UTC",
-      "pub_timestamp": 1797935700,
-      "description": "Implement the connection and integration of bus ticket booking services on the VNeID application. Vietnam.vn",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
     },
     {
       "title": "FC Bayern Munich to use MAN Lion’s Coach E electric coach for selected journeys ahead of series production",
@@ -326,19 +287,6 @@
       "badge_color": "amber"
     },
     {
-      "title": "Transerco replaces diesel buses on six Hanoi routes with 57 EVs",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3luOGJwbHhZY0xiU2d6UWtUdUtpV0llTHEzSkZES3JXdnlZU1U0emh2dFJnamFZQ2JUTW81VFFBT1YwTjV3Wkp5ckwybk1NVFBaN3U4cDZDalN3RnU2MXU5T1MxdkMzQTE2MjhMQ1JadENmVzk0ZlkyZGpxUF91UlVycmhLdmtrNW9BQ3FHSUZSQ0NIOHBEVExMVHZ2TTM2WDU0?oc=5",
-      "source": "electrive.com",
-      "pub_date": "2026-12-21 17:30:00 UTC",
-      "pub_timestamp": 1797874200,
-      "description": "Transerco replaces diesel buses on six Hanoi routes with 57 EVs electrive.com",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
       "title": "Kinetic Installs Automated Bus Charging System at Auckland Depot",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmZLemNXRUwxa2ZDQnlkRzdEME9YdGwtbURQNlBwbjh4aW9vaUExUHVOMWVsRG5BZ0FIN3RYelJEYzBCeklqa0ZuVGhCRVV5Rjg5YnUzRHpJZlJIOWpLZTkwUmp1c3V0OFJjbEVjeC1pZ1hrRVpKdXNPeURHdDU3dHZiMGdCYUxjdFE2dlJobw?oc=5",
       "source": "Bus-News",
@@ -363,19 +311,6 @@
       "category_vi": "Xe Tự Hành & AI",
       "category_id": "autonomous",
       "badge_color": "purple"
-    },
-    {
-      "title": "Vietnam's Kim Long taps BYD technology in new battery plant",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXNqZlNZUmhSb1FkcGlLTGg3Z0hsUXRUVmpYRnRLUncyekFXcnZ6X2FXNVFsaExJQUdSbE14dmJGbXh2N182bDRJSlVYbGFPd2c5WWpaR3I4QU9OZXlyczEzQTNIVXJZT1lzUE1rTldzQ2hKcG9wOFdTZ0c1Z01QUk54YXNkOTNubTVhMDkzTEhSWmxJcGwwVDU1cFR0N1Nncm9GNnIzMko3V29HbTYtTmdKV0VJTkpUX1hCaVlsWQ?oc=5",
-      "source": "Nikkei Asia",
-      "pub_date": "2026-12-21 05:27:00 UTC",
-      "pub_timestamp": 1797830820,
-      "description": "Vietnam's Kim Long taps BYD technology in new battery plant Nikkei Asia",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
     },
     {
       "title": "Hyundai Motor Launches South Korea's First Wheelchair-Accessible Hydrogen Regional Bus, 1,130 km on a Single Fill",
@@ -430,19 +365,6 @@
       "badge_color": "blue"
     },
     {
-      "title": "Accelerate the transition to electric and green energy buses.",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTF2MlZ5YVYzRWlEU3EzRzFUWjdyOUo3aUxHT2xZcGdvTUJTTi1ER3hBenBpNDV1bG9HekticEFXTHpLbkhVUnV5dWNXUUdHbzhCdFVYcjB1bGhSYk9JUk50a3BMc1hzTk1WVHR1RkJBY1haZU1KMm42MlFLQmlRaGdJM3N4NjROTmJqZGNn?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-17 04:35:32 UTC",
-      "pub_timestamp": 1797482132,
-      "description": "Accelerate the transition to electric and green energy buses. Vietnam.vn",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
       "title": "Oman to test a green hydrogen-powered public bus",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbnJFb04yV2NxU1JUOXRYZF9BM2dNNVIyaFdLa1phMjgwQmdHZFRIQ1VpcWdVNy1VX0FMZVIzVFRJUm9kenlPLVl2aUZJRnd2OVk5bkF5MVFTeU1KR0RfWUZNVldISjh3TXphamhOUUxlZGJDMUc5T0NCRzZ0TGtLY05LOWxKSElLVnJMcjNHdGE1WGNpWHdkLdIBoAFBVV95cUxOUFlWLU5yTWRrZUJZdjR0Z0FuV3RVODFqYXFpU3Z3RjhOVVUwamNnTUo0QVBxS3R1aTR3MGhtQjdocExYeHFYZUFJUVByVUlURTRrSDNGM1dEQV90LU1jLWlvS2tDV2VoSUctYmJQVmRkZ25QVEVZQ1U5RmF3ZThRTFJiTmdIZDdNMnpMT0VVLVlXc3ZxbHh3M3FrVmZ2OHZP?oc=5",
       "source": "The Global Energy Association",
@@ -495,19 +417,6 @@
       "badge_color": "blue"
     },
     {
-      "title": "Seven people vs. 2,500 buses: A surprisingly small team behind Ho Chi Minh City's bus network",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU1JYUEU3WHY0cF9sUm15Y0QxZUx2RHUtV1UwVnhhaXRwa2ZLOGlvWHZRV0JibE1LN09hVkktSDhFeldTWDFBSFQtT1hKU3RMVW1nOUJQcnNfMGxsWnJTYi11UllrQklEQW15SXY3VlhLWkxyamZaOEYydFlKU3lfUDJaMVliTzI0RTNZMU9EYzJJMFVCQVVkdTRMQUhxdUlVc2E0WlBBSDJ0bzNBbzNpZ2JLeWZQM3h3d1E3LW5DNTEzVkpfZXVlNHN5cV9FOFl2RHc?oc=5",
-      "source": "Tuoi Tre News | The News Gateway to Vietnam",
-      "pub_date": "2026-12-15 08:00:00 UTC",
-      "pub_timestamp": 1797321600,
-      "description": "Seven people vs. 2,500 buses: A surprisingly small team behind Ho Chi Minh City's bus network Tuoi Tre News | The News Gateway to Vietnam",
-      "image": "",
-      "category": "Electric & E-Bus",
-      "category_vi": "Xe Buýt Điện",
-      "category_id": "electric",
-      "badge_color": "emerald"
-    },
-    {
       "title": "VinFast targets European growth with VF 6 SUV and certified e-buses",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1N3SFlBSHVQQTF6ck1vVXRRUlFoMjZXZDRFdUUxdkxwb3NpSVNHcmVjVjZCWm9XanY1Q2dFc1hjcEVRYjFERlluTTY0RWJZNVJvbEZJalJVUDRYaWI5QjNJWXhINDIzYTNiT1ZxVUNSZngwd2Q1U21URmcxWmc3MS1JLTZPTXl2QWpGajJjRDRfeGwweFZHWS15aFdSazFRQWthbXpTcDE4Q2dsZnhSTVZOVEVpZw?oc=5",
       "source": "scanx.trade",
@@ -540,19 +449,6 @@
       "pub_date": "2026-12-12 08:00:00 UTC",
       "pub_timestamp": 1797062400,
       "description": "KIM LONG MOTOR delivers the first batch of electric buses under a contract for 600 luxury vehicles in Myanmar. Vietnam.vn",
-      "image": "",
-      "category": "Market & Tenders",
-      "category_vi": "Thị Trường & Dự Án",
-      "category_id": "market",
-      "badge_color": "blue"
-    },
-    {
-      "title": "Free bus service in Hanoi: An investment and economic efficiency dilemma.",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeHpscnBBNUU2Y3FKSk9Dc3JTaG0tVVVUTHFudGxoRVN5VWNPaEhmZVBTbUpSTUVDOUxFRWQyc2JyRlg5c0hqZmt4dHpmZGZaSDkyclJHX01tWDBLZWU3ak1WU1VDZGM1NXJQUFF5bDY2Tm9aQ3d6R2FLcDdTVzJUdWE1MFc3aEkwWE5IOWpR?oc=5",
-      "source": "Vietnam.vn",
-      "pub_date": "2026-12-11 08:00:00 UTC",
-      "pub_timestamp": 1796976000,
-      "description": "Free bus service in Hanoi: An investment and economic efficiency dilemma. Vietnam.vn",
       "image": "",
       "category": "Market & Tenders",
       "category_vi": "Thị Trường & Dự Án",
@@ -742,6 +638,19 @@
       "badge_color": "emerald"
     },
     {
+      "title": "Bus Interior Components Market Size, Share | Forecast [2034]",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWNxWFRFUjRudk5nd1dtOU9YRGtGMl82Y3J4aTBrQ1JRTTVmX3NpUW43QmRqc3VQWUJZMnB4QV82NFhBdDAwcDFZU2NNN2phWTd0Ql9wUHZpYmQ2cUFRTlR5UnBCSUgwYkdfWEJNbVJrQU9zYzFfbmx2Ym9icVk1TkNWMA?oc=5",
+      "source": "Fortune Business Insights",
+      "pub_date": "2026-11-30 08:00:00 UTC",
+      "pub_timestamp": 1796025600,
+      "description": "Bus Interior Components Market Size, Share | Forecast [2034] Fortune Business Insights",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
       "title": "Bus Air Suspension System Market Size, Share | Growth [2034]",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNThkWVFjNUlCY2ZMempBWWMxQWJ4NHNvRFF5Nkc0M0Q0cHBDV1ZzWHAycXVxRkpXZ2szS0hkMGpkVVI0dXBmS0lKcDA2UXhXNEVzOUZWXzgtcU1iZmFvMnZCZkpWS0NZYmJoVlE1Q3JSV1Z4blZUd3BPQVFEZ09sMXJxYXNjZw?oc=5",
       "source": "Fortune Business Insights",
@@ -781,19 +690,6 @@
       "badge_color": "emerald"
     },
     {
-      "title": "Inside VinFast's Net-Zero Climate Commitment",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaTDNMVnhnMUF5ZEJrU2ttRm1CVkNoWDM4VjlRM2M3X0kwbGlNc0lXSEY0djJXXzhTQ21VUFVyd1RDWENldUxDeTF4WnMzcmZrbTMyaTNjUnQ2a05GSTdYRWRyZTJ1WGVtT0hOX0ZHU0JjQkpaQnJCdTg4WQ?oc=5",
-      "source": "Investing News Network",
-      "pub_date": "2026-11-26 08:00:00 UTC",
-      "pub_timestamp": 1795680000,
-      "description": "Inside VinFast's Net-Zero Climate Commitment Investing News Network",
-      "image": "",
-      "category": "Market & Tenders",
-      "category_vi": "Thị Trường & Dự Án",
-      "category_id": "market",
-      "badge_color": "blue"
-    },
-    {
       "title": "Kim Long Motor Delivers 100 EV-G34 Electric Sleeper Buses",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaFd1eUgwOFVtc0R2R3hoVk4xQ0dibEJZTXJ2cnU1c0p0T1hUSFBWN2pTVUtOSzRpVlRaUmRuT1E0cE1lZEpuWldvYkkxYzNVeEZMdDhueXJ4RFEyOXF5YVVraFJsclAwZTBxUzRuTUt0WllpLW9fSFQwVVpsX3RPOFdObjF1U0FLbkttaEhMRjBfODhELWJURjNoSmJBQ0dSU1pGYTBySkdpaXZOQ0s1SnFERkxmRm1FaHVnUGVKNV9hT2pwVy1XMi10UTExOTZiZ3J0REN4T1htbm12eGFZckh5SQ?oc=5",
       "source": "Fuel Cells Works",
@@ -805,6 +701,19 @@
       "category_vi": "Hydro & Pin Nhiên Liệu",
       "category_id": "hydrogen",
       "badge_color": "sky"
+    },
+    {
+      "title": "Inside VinFast's Net-Zero Climate Commitment",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbF83LXIwZkR0Mmc5LWlSMWtyQi1DREpGMTNMaWg4dmhhVVFsOTg5MEI3a2hLWTI1OWpxMGZUOV9Xc1Vqc3ZscGJRVHFVWEVSNmhhcTRHS1FLRVAzRFROaGR5ZmVQMHR1WFdTRGN6OUo5ZlVWSk5EQlB5UnFCck5CVlFvdnEySTJ5Vmd4NXFMaVYwdElKY3VObVJUd29zSTg1?oc=5",
+      "source": "PR Newswire",
+      "pub_date": "2026-11-26 08:00:00 UTC",
+      "pub_timestamp": 1795680000,
+      "description": "Inside VinFast's Net-Zero Climate Commitment PR Newswire",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
     },
     {
       "title": "VinFast signs US electric bus deal, details net-zero roadmap",
@@ -1052,6 +961,97 @@
       "category_vi": "Xe Buýt Điện",
       "category_id": "electric",
       "badge_color": "emerald"
+    },
+    {
+      "title": "Rotterdam’s Driverless Shuttle Has Been Autonomous For Almost 30 Years",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2M4R3FEVnNCTnZpZXNWNVNBdjR2V1BOY1R2aklWcGZWdndZTWtRcU55WnBSYjlwaEJZdGFnbnNORmo4THliemEyYTV4LTQ5b2RXU0NMTDRjOWM0VkJjQlFFaGszUjR1MTA0X3l5dGlUUjYyekVpQ0VmUl91YTJjd3NBQTNvVE5lUWJIODBjQ3gtVjJDUzNGSHJTRk1GX2s?oc=5",
+      "source": "Gadget Review",
+      "pub_date": "2026-11-16 08:00:00 UTC",
+      "pub_timestamp": 1794816000,
+      "description": "Rotterdam’s Driverless Shuttle Has Been Autonomous For Almost 30 Years Gadget Review",
+      "image": "",
+      "category": "Autonomous & AI",
+      "category_vi": "Xe Tự Hành & AI",
+      "category_id": "autonomous",
+      "badge_color": "purple"
+    },
+    {
+      "title": "As it seeks exemption for ZE rules, Sacramento RT wins $57.7M for electric buses",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pelAyTVc2aXdtR2VBdTZxOEJZdUlVdHZlbFdWaDdGbGNBZ2w2a1VVbkpoLW42T1kwSnNDa25wZkdqSHlab09QMTNIZUF4elB1b2NYSjhxU2FHMkJYM1FYRGdLVURiMXRvM3VoR2xhOHBENjM1V09qSWpB0gF6QVVfeXFMT0hPcVU4Rk1xRnNVd1V1aG42NkE3bjVSQU5CeUQ4cW5tYWtnNnZURzlsVDZUVnlaamtqWlBUUnM5MUw2UHBzV2R6VHlBZW9velRHUndVZkthZ1ktVmFjQTNUWHFpT0VMd1hyN2VoNTUtU1BHbXRKMnZlN0E?oc=5",
+      "source": "Sacramento Bee",
+      "pub_date": "2026-11-16 08:00:00 UTC",
+      "pub_timestamp": 1794816000,
+      "description": "As it seeks exemption for ZE rules, Sacramento RT wins $57.7M for electric buses Sacramento Bee",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Sacramento, Calif., Wins $57.7M in Grants for Electric Buses",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWljWGtfX2NuZjdKeHFWc2ZlcDcyY05CMzdmOUtUYWMzU2l4QWRWVS1rUUZyaUVXTVpqSWJVRmlkU29ZVzh5V09uTUN4cWx0V2tycDFaTkdLTXdaZUt5X1Vtbk5rM3ZZZG05cTdNdUpYYXlXNUhjOThCd1hwd2gwQTBWeW5MakhfUzFPWl8xMlA0NU5ja1pyaTlQYw?oc=5",
+      "source": "GovTech",
+      "pub_date": "2026-11-13 08:00:00 UTC",
+      "pub_timestamp": 1794556800,
+      "description": "Sacramento, Calif., Wins $57.7M in Grants for Electric Buses GovTech",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "City Delays Hydrogen Bus Proposal as Questions Mount Over Technology’s Future",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzhDYnp6Zmp3UU9aQ1M2MnJ1c1RrdXIzLTNtbjB6b0U1RmVMYWVmbUpYaHBMNW85ckNmT3NCWkI1R2FHNWtFMnVDMTVTM25XN0dEcjdfdlBzTjBCdEl1dlczakNxLURUZ2dULVBLTWk1dXgxNzNUX1p5amVOcGN1dVAtQ21jc1pIZ2tsVnNFb3c3QVcxMVhWODRmZFYzVXJUZ3h2QmJzWGg?oc=5",
+      "source": "Pasadena Now",
+      "pub_date": "2026-11-12 08:00:00 UTC",
+      "pub_timestamp": 1794470400,
+      "description": "City Delays Hydrogen Bus Proposal as Questions Mount Over Technology’s Future Pasadena Now",
+      "image": "",
+      "category": "Hydrogen & Fuel Cell",
+      "category_vi": "Hydro & Pin Nhiên Liệu",
+      "category_id": "hydrogen",
+      "badge_color": "sky"
+    },
+    {
+      "title": "India: Olectra deploys 35 electric buses in Chhatrapati Sambhajinagar",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQm1ETmRrVzg1Y09WWklES3ZYNnFnclM2VkppX3ZjTUVlenFGaU9uNHd2V3NOTDRfOVVuM3RqNF8zNlZGSDVjYk9zYjRHQlc1Vm1SdjE1czZyTGYySTBxN3ZBVkFRbkdQbl85ODJfOXFHS0lERFRyME9ua3EtM2J0aGJfcTdKZEFvR0FuRXZvazFoSWE3TGxjRzVwRTFlT2pSUmVHWUowZC1XUQ?oc=5",
+      "source": "electrive.com",
+      "pub_date": "2026-11-12 08:00:00 UTC",
+      "pub_timestamp": 1794470400,
+      "description": "India: Olectra deploys 35 electric buses in Chhatrapati Sambhajinagar electrive.com",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Washington’s First Electric Bus Base - Powerlines",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYVpiSldXOU5RdXpLYUMta1h6Mi1meHNUaHhvZzI0RV9HTGdEWEM2d1RoSFZRWVE1MzRRUlB6TVBlYjNGS3ZlejlsLVcybGtSMWhZSmZXTmE1LU93cjNvM09BcE1EZ1lJODZJUE1Da1pVaGg3eUFEYWI2LThnWk11TXRLMGY?oc=5",
+      "source": "Seattle City Light (.gov)",
+      "pub_date": "2026-11-10 08:00:00 UTC",
+      "pub_timestamp": 1794297600,
+      "description": "Washington’s First Electric Bus Base Powerlines - Seattle City Light (.gov)",
+      "image": "",
+      "category": "Electric & E-Bus",
+      "category_vi": "Xe Buýt Điện",
+      "category_id": "electric",
+      "badge_color": "emerald"
+    },
+    {
+      "title": "Top 8 RoboBus Manufacturers in 2026 for Autonomous Public Transport",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTk1rUW5FMDVZVi02cjRpcUcyQVdBNlJDTm5wWDlaVTFOc3JNUThqYVhHdDYzLWh5MlNfVU5HQlFxdGJROW5MTVRGaVJRYzRFazNfRXlvSDU3VE95c1NWRHBDUnJ4NXduRlFmSVRSTy1HWnFkTW5uQm9mRjMyZTR1aVlYbW02NlgtaXZ2cUlucGlrcTQyY3FWMWJ5d05QbGNKYTB1OUN0cXRVeVM0U2pjakxwcWpzVmIzV0JKZE4yMmxGNWpkR0RNWQ?oc=5",
+      "source": "The Des Moines Register",
+      "pub_date": "2026-11-10 08:00:00 UTC",
+      "pub_timestamp": 1794297600,
+      "description": "Top 8 RoboBus Manufacturers in 2026 for Autonomous Public Transport The Des Moines Register",
+      "image": "",
+      "category": "Autonomous & AI",
+      "category_vi": "Xe Tự Hành & AI",
+      "category_id": "autonomous",
+      "badge_color": "purple"
     }
   ]
 }
